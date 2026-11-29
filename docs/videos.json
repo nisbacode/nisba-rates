@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-11-28T15:49:30+00:00",
+ "checked_at": "2026-11-29T15:51:37+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "GVv-EA5P0n4",
+   "title": "As a Sharia-compliant financial adviser, this is how we work \ud83d\udc47",
+   "published_at": "2026-11-28T15:53:32Z",
+   "url": "https://www.youtube.com/watch?v=GVv-EA5P0n4",
+   "duration": "PT1M13S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/GVv-EA5P0n4/hqdefault.jpg",
+   "description": "#foryou #xycba #halalinvesting #islamicfinance #muslimsinuk"
+  },
   {
    "id": "Wno8bATw1pI",
    "title": "Comment \u201cGuide\u201d to receive a free intro into Halal Investing #foryou #xycba #investing #muslim",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/D2-DjW-z7y0/hqdefault.jpg",
    "description": "#foryou #xybcaa #muslims #publicchallenge #savings"
-  },
-  {
-   "id": "2b12BBc_LRk",
-   "title": "The Six Steps To Halal Investing",
-   "published_at": "2026-09-10T17:00:14Z",
-   "url": "https://www.youtube.com/watch?v=2b12BBc_LRk",
-   "duration": "PT17M18S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/2b12BBc_LRk/hqdefault.jpg",
-   "description": "In this video we go over the 6 steps to Halal Investing.\n\n\ud83d\udcd6 The book the video is based off: https://www.nisba.co.uk/playbook\n\n\u26a0\ufe0f Disclaimer: This video is for educational purposes only and should not be considered financial advice. Always do your own research before making any investment decisions."
   }
  ]
 }
