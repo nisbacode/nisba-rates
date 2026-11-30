@@ -115,16 +115,19 @@ def unexplained_moves(f: dict, rows) -> list[str]:
     if not is_income_class(f):
         return []
     ex = {dt.date.fromisoformat(d["ex_date"]) for d in f.get("distributions", [])}
+    # Moves someone has checked and found genuine (not a payout), listed in funds.json.
+    checked = {dt.date.fromisoformat(c["date"]) for c in f.get("checked_moves", [])}
     found = []
     old = list(reversed(rows))
     for (d0, v0), (d1, v1) in zip(old, old[1:]):
         if (d1 - d0).days > 5 or not v0:
             continue  # a gap in the stored history, not one day's move
         move = (v1 / v0 - 1) * 100
-        if abs(move) > BIG_MOVE and not any(d0 < e <= d1 for e in ex):
+        if abs(move) > BIG_MOVE and d1 not in checked and not any(d0 < e <= d1 for e in ex):
             found.append(f"- {f['name']} ({f['ticker']}): price moved {move:+.2f}% on {d1} "
-                         f"({v0} to {v1}) with no distribution recorded. Add it to funds.json if this was a payout, "
-                         "or check the FT price if not.")
+                         f"({v0} to {v1}) with no distribution recorded. If it was a payout, add it to "
+                         "distributions in funds.json. If the FT price is wrong, delete that date from "
+                         "funds/ft_prices.json. If the move is genuine, add it to checked_moves.")
     return found
 
 
