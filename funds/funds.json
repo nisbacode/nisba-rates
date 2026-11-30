@@ -177,7 +177,7 @@
   },
   {
    "ticker": "HBKS",
-   "name": "HSBC International Funds ICAV - International Sukuk UCITS ETF",
+   "name": "HSBC Global Sukuk UCITS ETF (USD, accumulating, GBP-traded line)",
    "category": "ETF",
    "alpha_vantage_ticker": "HBKS.LON",
    "yahoo_finance_ticker": "HBKS.L",
@@ -372,7 +372,7 @@
   },
   {
    "ticker": "HBKU",
-   "name": "HSBC International Funds ICAV - International Sukuk UCITS ETF",
+   "name": "HSBC Global Sukuk UCITS ETF (USD, accumulating)",
    "category": "ETF",
    "alpha_vantage_ticker": null,
    "yahoo_finance_ticker": "0P0001DXPD",
@@ -442,7 +442,20 @@
     "xid": "959100167",
     "type": "etfs"
    },
-   "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie0009u8ibu8/gb/en/factsheet"
+   "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie0009u8ibu8/gb/en/factsheet",
+   "distributions": [
+    {
+     "ex_date": "2026-02-10",
+     "amount": 0.230475,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-08-13",
+     "amount": 0.226966,
+     "currency": "USD"
+    }
+   ],
+   "distributions_source": "HSBC AM monthly factsheets (31 Mar 2026 and 31 Oct 2026)"
   },
   {
    "ticker": "ISDE",
@@ -714,7 +727,35 @@
     "xid": "690392117",
     "type": "funds"
    },
-   "factsheet": "https://www.franklintempleton.lu/download/en-lu/factsheet/64da043a-b32b-48aa-8587-91e2b260c62e/Factsheet-FranklinGlobalSukukFund-W(Qdis)GBP-H1-16214-BB3-FF-LU-en-GB.PDF"
+   "factsheet": "https://www.franklintempleton.lu/download/en-lu/factsheet/64da043a-b32b-48aa-8587-91e2b260c62e/Factsheet-FranklinGlobalSukukFund-W(Qdis)GBP-H1-16214-BB3-FF-LU-en-GB.PDF",
+   "distributions": [
+    {
+     "ex_date": "2025-11-10",
+     "amount": 0.129,
+     "currency": "GBP"
+    },
+    {
+     "ex_date": "2026-02-02",
+     "amount": 0.124,
+     "currency": "GBP"
+    },
+    {
+     "ex_date": "2026-05-01",
+     "amount": 0.115,
+     "currency": "GBP"
+    },
+    {
+     "ex_date": "2026-08-03",
+     "amount": 0.118,
+     "currency": "GBP"
+    },
+    {
+     "ex_date": "2026-11-02",
+     "amount": 0.12,
+     "currency": "GBP"
+    }
+   ],
+   "distributions_source": "Franklin Templeton fund page, Dividends history (W (Qdis) GBP-H1), checked 30 Nov 2026"
   },
   {
    "ticker": "LU1195185126",
@@ -737,7 +778,35 @@
     "xid": "85481598",
     "type": "funds"
    },
-   "factsheet": "https://www.franklintempleton.co.uk/download/en-gb/factsheet/93e729b9-3dc6-4ab6-b3fd-a3f1802d42c3/Factsheet-FranklinGlobalSukukFund-W(Qdis)USD-16214-BB-FF-GB-en-GB.PDF"
+   "factsheet": "https://www.franklintempleton.co.uk/download/en-gb/factsheet/93e729b9-3dc6-4ab6-b3fd-a3f1802d42c3/Factsheet-FranklinGlobalSukukFund-W(Qdis)USD-16214-BB-FF-GB-en-GB.PDF",
+   "distributions": [
+    {
+     "ex_date": "2025-11-10",
+     "amount": 0.126,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-02-02",
+     "amount": 0.124,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-05-01",
+     "amount": 0.112,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-08-03",
+     "amount": 0.116,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-11-02",
+     "amount": 0.117,
+     "currency": "USD"
+    }
+   ],
+   "distributions_source": "Franklin Templeton fund page, Dividends history (W (Qdis) USD), checked 30 Nov 2026"
   },
   {
    "ticker": "LU3297715396",
@@ -1068,7 +1137,30 @@
     "xid": "1026739337",
     "type": "etfs"
    },
-   "factsheet": "https://etf.dws.com/en-gb/AssetDownload/Index/a1708158-01ee-4106-8db8-e10cdfe3893b/Factsheet.pdf"
+   "factsheet": "https://etf.dws.com/en-gb/AssetDownload/Index/a1708158-01ee-4106-8db8-e10cdfe3893b/Factsheet.pdf",
+   "distributions": [
+    {
+     "ex_date": "2026-02-18",
+     "amount": 0.2675,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-05-20",
+     "amount": 0.3039,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-08-19",
+     "amount": 0.3096,
+     "currency": "USD"
+    },
+    {
+     "ex_date": "2026-11-18",
+     "amount": 0.3147,
+     "currency": "USD"
+    }
+   ],
+   "distributions_source": "DWS/Xtrackers fund page, Dividends section, checked 30 Nov 2026"
   },
   {
    "ticker": "MWIX",
