@@ -71,7 +71,7 @@
   <div class="nr-fscs" id="nr-fscs" hidden>Deposits are protected by the FSCS up to £120,000 per person, per banking group. Above that, consider splitting your savings across different banks.</div>
   <div class="nr-list" id="nr-list" aria-live="polite"></div>
 
-  <p class="nr-help">Not sure which account suits you? <a href="https://www.nisba.co.uk/events" data-nr-cta="events">Join a free live event</a> or <a href="#two-step" data-nr-cta="guide">get our free guide</a>.</p>
+  <p class="nr-help">Not sure which account suits you? <a href="https://www.nisba.co.uk/events" data-nr-cta="events">Join a free live event</a> or <a href="#two-step" data-nr-cta="guide">watch our free intro to halal investing</a>.</p>
 
   <p class="nr-small">FSCS protection is up to £120,000 per person, per banking group, and money with the same bank directly, through Raisin or through Prosper all counts towards that one limit. Some Prosper rates for new customers include a Prosper boost, which is not FSCS protected. Estimated profit is a guide only and is not guaranteed; always confirm the rate and terms with the provider. Education only, not personalised financial advice.</p>
   <details class="nr-how"><summary>How we compare</summary><p>Rates are read from each bank's own website and from Prosper every morning. Raisin rates are checked by hand. Where the same account is offered direct and through Raisin or Prosper, we show the best rate you can get for your amount and list the other places underneath. Islamic banks pay an expected profit rate rather than interest. Estimated profit covers the first year, or the full term if shorter.</p></details>
@@ -355,7 +355,18 @@
   // Clicks out to a provider, and on the help links under the list.
   $('nr-app').addEventListener('click', function(e){
     var a = e.target.closest('a'); if (!a) return;
-    if (a.dataset.nrCta){ track('nr_help_click', {target: a.dataset.nrCta}); return; }
+    if (a.dataset.nrCta){
+      track('nr_help_click', {target: a.dataset.nrCta});
+      // Kajabi only wires #two-step links present at page load, so open its pop-up the same way it does.
+      var pop = a.dataset.nrCta === 'guide' && document.getElementById('two-step');
+      if (pop){
+        e.preventDefault();
+        pop.classList.add('modal--open', 'show');
+        document.body.classList.add('stop-scroll--body');
+        document.documentElement.classList.add('stop-scroll--html');
+      }
+      return;
+    }
     var card = a.closest('.nr-card'); if (!card) return;
     var cards = [].slice.call($('nr-list').querySelectorAll('.nr-card'));
     track('nr_provider_click', {
