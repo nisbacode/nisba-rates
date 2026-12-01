@@ -101,7 +101,7 @@ root.innerHTML="<div id=\"nr-app\" class=\"nr\">\n  <div class=\"nr-panel\">\n  
   var state = { amount: 10000, type: 'all', isa: 'all', term: 999, sort: 'rate', elig: true, showAll: false };
   var data = null;
   var btnStyle = (location.search.match(/[?&]nr-btn=(purple|tint|orangeline)/) || [])[1];
-  if (btnStyle) $('nr-app').classList.add('btn-' + btnStyle);
+  $('nr-app').classList.add('btn-' + (btnStyle || 'tint'));
 
   // Analytics: send events to GA4 (gtag from Kajabi's GA integration) and to the GTM dataLayer.
   function track(name, params){
