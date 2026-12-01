@@ -280,6 +280,15 @@ root.innerHTML="<div id=\"nr-app\" class=\"nr\">\n  <div class=\"nr-panel\">\n  
         pop.classList.add('modal--open', 'show');
         document.body.classList.add('stop-scroll--body');
         document.documentElement.classList.add('stop-scroll--html');
+        if (!pop.dataset.nrClose){
+          pop.dataset.nrClose = '1';
+          pop.addEventListener('click', function(ev){
+            if (!ev.target.closest('.close-x') && ev.target.closest('.modal__content')) return;
+            pop.classList.remove('modal--open', 'show');
+            document.body.classList.remove('stop-scroll--body');
+            document.documentElement.classList.remove('stop-scroll--html');
+          });
+        }
       }
       return;
     }
