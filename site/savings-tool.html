@@ -138,6 +138,13 @@
 .nr-cta:hover,.nr-card.best .nr-cta{background:var(--ink);color:#fff!important}
 .nr-card.best .nr-cta:hover{background:#000}
 .nr-card.off .nr-cta{border-color:#d8cfc4;color:var(--mut)!important;background:#fff}
+.nr.btn-purple .nr-cta{background:#2e1a47;border-color:#2e1a47;color:#fff!important}
+.nr.btn-purple .nr-cta:hover{background:#45296a}
+.nr.btn-tint .nr-cta{background:#ffe9cc;border-color:#ffe9cc;color:#7a3d00!important}
+.nr.btn-tint .nr-cta:hover,.nr.btn-tint .nr-card.best .nr-cta{background:#ffd9a6;border-color:#ffd9a6;color:#7a3d00!important}
+.nr.btn-orangeline .nr-cta{background:#fff;border-color:var(--o);color:var(--ink)!important}
+.nr.btn-orangeline .nr-cta:hover,.nr.btn-orangeline .nr-card.best .nr-cta{background:#fff1df;color:var(--ink)!important}
+.nr.btn-purple .nr-card.off .nr-cta,.nr.btn-tint .nr-card.off .nr-cta,.nr.btn-orangeline .nr-card.off .nr-cta{background:#fff;border-color:#d8cfc4;color:var(--mut)!important}
 .nr-alt{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-top:1px dashed var(--line);padding-top:12px;margin-top:-4px;font-size:13px}
 .nr-alt-h{font-weight:600;color:var(--mut);margin-right:2px}
 .nr-alt-o{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink)!important;text-decoration:none!important;transition:border-color .15s}
@@ -180,6 +187,8 @@
   var $ = function(id){ return document.getElementById(id); };
   var state = { amount: 10000, type: 'all', isa: 'all', term: 999, sort: 'rate', elig: true, showAll: false };
   var data = null;
+  var btnStyle = (location.search.match(/[?&]nr-btn=(purple|tint|orangeline)/) || [])[1];
+  if (btnStyle) $('nr-app').classList.add('btn-' + btnStyle);
 
   // Analytics: send events to GA4 (gtag from Kajabi's GA integration) and to the GTM dataLayer.
   function track(name, params){
