@@ -2,28 +2,20 @@
 <div id="nr-app" class="nr">
   <div class="nr-panel">
     <div class="nr-top">
-      <div class="nr-row nr-row-amount">
-        <label class="nr-label" for="nr-amount">How much do you want to save?</label>
-        <div class="nr-amount-wrap">
-          <span class="nr-pound">£</span>
-          <input id="nr-amount" class="nr-amount" type="text" inputmode="numeric" value="10,000" aria-label="Deposit amount in pounds">
-        </div>
-        <div class="nr-chips" id="nr-presets">
-          <button type="button" data-v="1000">£1k</button>
-          <button type="button" data-v="5000">£5k</button>
-          <button type="button" data-v="10000">£10k</button>
-          <button type="button" data-v="25000">£25k</button>
-          <button type="button" data-v="50000">£50k</button>
-          <button type="button" data-v="100000">£100k</button>
-        </div>
-      </div>
       <div class="nr-row">
-        <span class="nr-label">Account type</span>
-        <div class="nr-seg" id="nr-type">
+        <span class="nr-label">What kind of account?</span>
+        <div class="nr-seg nr-seg-lg" id="nr-type">
           <button type="button" data-v="all" class="on">All</button>
           <button type="button" data-v="easy">Easy access</button>
           <button type="button" data-v="notice">Notice</button>
           <button type="button" data-v="fixed">Fixed term</button>
+        </div>
+      </div>
+      <div class="nr-row nr-row-amount">
+        <label class="nr-label" for="nr-amount">Amount to save</label>
+        <div class="nr-amount-wrap">
+          <span class="nr-pound">£</span>
+          <input id="nr-amount" class="nr-amount" type="text" inputmode="numeric" value="10,000" aria-label="Deposit amount in pounds">
         </div>
       </div>
     </div>
@@ -89,7 +81,8 @@
 .nr-checked.ok .nr-dot{background:#22a35a;box-shadow:0 0 0 4px rgba(34,163,90,.15)}
 .nr-checked.warn .nr-dot{background:#e0a100}
 .nr-panel{background:var(--cream2);border-radius:24px;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
-.nr-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 24px;align-items:start}
+.nr-top{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px 28px;align-items:end}
+.nr .nr-seg-lg button{padding:12px 22px;font-size:15px}
 .nr-toggle{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:transparent;border:0;padding:4px 0;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
 .nr-toggle:hover{color:var(--od)}
 .nr-toggle-sum{font-weight:400;color:var(--mut)}
@@ -104,10 +97,10 @@
 .nr-how p{margin:6px 0 0;line-height:1.6}
 .nr-row{display:flex;flex-direction:column;gap:8px;min-width:0}
 .nr-label{font-size:14px;font-weight:600}
-.nr-amount-wrap{display:flex;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:0 16px;max-width:360px;transition:border-color .15s}
+.nr-amount-wrap{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 16px;max-width:220px;transition:border-color .15s}
 .nr-amount-wrap:focus-within{border-color:var(--o)}
-.nr-pound{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:700;color:var(--o);margin-right:6px}
-.nr-amount{border:0;outline:0;background:transparent;font:700 30px/1 'Playfair Display',Georgia,serif;color:var(--ink);width:100%;padding:12px 0;min-width:0}
+.nr-pound{font-size:15px;font-weight:600;color:var(--mut);margin-right:4px}
+.nr-amount{border:0;outline:0;background:transparent;font:600 15px/1 Poppins,sans-serif;color:var(--ink);width:100%;padding:12px 0;min-width:0}
 .nr-chips{display:flex;flex-wrap:wrap;gap:8px}
 .nr-chips button,.nr-seg button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:500;cursor:pointer;transition:all .15s}
 .nr-chips button:hover,.nr-seg button:hover{border-color:var(--o)}
@@ -141,9 +134,10 @@
 .nr-profit b{display:block;font-size:18px;font-weight:600}
 .nr-why{display:block;font-size:12px;color:#b45309;margin-top:2px}
 .nr-stale{display:block;font-size:11.5px;color:var(--mut);margin-top:4px}
-.nr-cta{display:inline-flex;align-items:center;justify-content:center;background:var(--o);color:#fff!important;text-decoration:none!important;font-weight:600;font-size:14px;border-radius:999px;padding:12px 20px;white-space:nowrap;transition:background .15s}
-.nr-cta:hover{background:var(--od)}
-.nr-card.off .nr-cta{background:#d8cfc4}
+.nr-cta{display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1.5px solid var(--ink);color:var(--ink)!important;text-decoration:none!important;font-weight:600;font-size:14px;border-radius:999px;padding:12px 20px;white-space:nowrap;transition:background .15s}
+.nr-cta:hover,.nr-card.best .nr-cta{background:var(--ink);color:#fff!important}
+.nr-card.best .nr-cta:hover{background:#000}
+.nr-card.off .nr-cta{border-color:#d8cfc4;color:var(--mut)!important;background:#fff}
 .nr-alt{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-top:1px dashed var(--line);padding-top:12px;margin-top:-4px;font-size:13px}
 .nr-alt-h{font-weight:600;color:var(--mut);margin-right:2px}
 .nr-alt-o{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink)!important;text-decoration:none!important;transition:border-color .15s}
@@ -165,7 +159,9 @@
   .nr-panel{padding:18px;border-radius:20px}
   .nr-grid,.nr-top{grid-template-columns:1fr}
   .nr-top{gap:14px}
-  .nr-amount{font-size:26px;padding:9px 0}.nr-pound{font-size:26px}
+  .nr-amount-wrap{max-width:none}
+  .nr .nr-seg-lg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nr .nr-seg-lg button{padding:11px 10px;font-size:14px}
   .nr-summary{font-size:14px}
   .nr-chips{gap:6px}.nr-chips button,.nr-seg button{padding:7px 11px;font-size:12.5px}
   .nr-select{max-width:none;width:100%}
@@ -398,10 +394,8 @@
   function setAmount(v, fromInput){
     state.amount = Math.max(0, Math.min(10000000, v || 0));
     if (!fromInput) $('nr-amount').value = state.amount.toLocaleString('en-GB');
-    [].forEach.call($('nr-presets').children, function(x){ x.classList.toggle('on', Number(x.dataset.v) === state.amount); });
     state.showAll = false; render();
   }
-  $('nr-presets').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b){ setAmount(Number(b.dataset.v)); track('nr_filter', {filter: 'amount_preset', value: b.dataset.v}); } });
   $('nr-amount').addEventListener('input', function(){
     var raw = this.value.replace(/[^\d]/g, '');
     var n = Number(raw);
