@@ -215,7 +215,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Woodland Saver
 AER*
-4.20%
+5.05%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -226,7 +226,7 @@ More Info & Apply Online
 Account Name
 18 Month Fixed Term Woodland Saver
 AER*
-3.85%
+5.10%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -237,7 +237,7 @@ More Info & Apply Online
 Account Name
 2 Year Fixed Term Woodland Saver
 AER*
-3.85%
+5.15%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -270,7 +270,7 @@ More Info & Apply Online
 Account Name
 5 Year Fixed Term Woodland Saver
 AER*
-3.90%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -281,7 +281,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Community Saver
 AER*
-4.15%
+5.00%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -366,7 +366,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Woodland Cash ISA
 AER*
-3.75%
+5.00%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -377,7 +377,7 @@ More Info & Apply Online
 Account Name
 18 Month Fixed Term Woodland Cash ISA
 AER*
-3.60%
+5.00%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -388,7 +388,7 @@ More Info & Apply Online
 Account Name
 2 Year Fixed Term Woodland Cash ISA
 AER*
-3.60%
+5.10%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -421,7 +421,7 @@ More Info & Apply Online
 Account Name
 5 Year Fixed Term Woodland Cash ISA
 AER*
-3.75%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
