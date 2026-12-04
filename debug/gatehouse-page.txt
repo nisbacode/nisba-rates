@@ -53,14 +53,15 @@ Search
 Savings Log In
 Savings
 Savings overview
-Community Saver Account
+Our Savings App
 Our Easy Access Account
 Easy Access Account
-Our Savings App
+Community Saver Account
 Woodland Saver Accounts
 Our Regular Saver Account
 Fixed Term Deposits
 6 Month Fixed Term Woodland Saver
+1 Year Fixed Term Community Saver
 1 Year Fixed Term Woodland Saver
 18 Month Fixed Term Woodland Saver
 2 Year Fixed Term Woodland Saver
