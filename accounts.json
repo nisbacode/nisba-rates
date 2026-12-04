@@ -1056,6 +1056,42 @@
    "product": "al-rayan-fixed-9m"
   },
   {
+   "id": "pr-alrayan-bank-9-month-fixed-term-deposit-new-customers-only",
+   "bank": "al-rayan",
+   "platform": "Prosper",
+   "name": "9 Month Fixed Term Deposit (new Prosper customers)",
+   "type": "fixed",
+   "term_months": 9,
+   "isa": false,
+   "min": 10000,
+   "max": 1000000,
+   "rate": 4.86,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-9-month-fixed-term-deposit-new-customers-only",
+   "source": {
+    "kind": "prosper",
+    "page": "https://www.prosper.co.uk/savings/alrayan-bank-9-month-fixed-term-deposit-new-customers-only"
+   },
+   "product": "al-rayan-fixed-9m"
+  },
+  {
+   "id": "pr-alrayan-bank-1-year-fixed-term-deposit-new-customers-only",
+   "bank": "al-rayan",
+   "platform": "Prosper",
+   "name": "12 Month Fixed Term Deposit (new Prosper customers)",
+   "type": "fixed",
+   "term_months": 12,
+   "isa": false,
+   "min": 10000,
+   "max": 1000000,
+   "rate": 5.4,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-1-year-fixed-term-deposit-new-customers-only",
+   "source": {
+    "kind": "prosper",
+    "page": "https://www.prosper.co.uk/savings/alrayan-bank-1-year-fixed-term-deposit-new-customers-only"
+   },
+   "product": "al-rayan-fixed-12m"
+  },
+  {
    "id": "pr-alrayan-bank-1-year-fixed-term-deposit",
    "bank": "al-rayan",
    "platform": "Prosper",
