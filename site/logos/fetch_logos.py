@@ -23,7 +23,8 @@ SIZE = 128
 
 
 def get(url):
-    r = requests.get(url, headers=UA, timeout=20)
+    headers = {"User-Agent": "NisbaLogoFetcher/1.0 (https://www.nisba.co.uk)"} if "wikimedia.org" in url else UA
+    r = requests.get(url, headers=headers, timeout=20)
     r.raise_for_status()
     return r
 
@@ -63,6 +64,19 @@ def candidates(domain):
     return list(dict.fromkeys(urls))
 
 
+def trim(img):
+    """Cut away transparent or white margins."""
+    bg = Image.new("RGBA", img.size, (255, 255, 255, 255))
+    flat = Image.alpha_composite(bg, img).convert("L").point(lambda v: 255 if v < 245 else 0)
+    box = flat.getbbox()
+    return img.crop(box) if box else img
+
+
+def cut(img, crop):
+    w, h = img.size
+    return trim(img.crop((int(crop[0] * w), int(crop[1] * h), int(crop[2] * w), int(crop[3] * h))))
+
+
 def square(img):
     img = img.copy()
     img.thumbnail((SIZE, SIZE), Image.LANCZOS)
@@ -95,6 +109,8 @@ def main():
             failed.append(key)
             report.append(f"| {key} | none found | |")
             continue
+        if src.get("crop"):
+            best = (cut(best[0], src["crop"]), best[1])
         square(best[0]).save(here / f"{key}.png", optimize=True)
         report.append(f"| {key} | {best[1]} | {best[0].size[0]}x{best[0].size[1]} |")
     (here / "logos-report.md").write_text("\n".join(report + log) + "\n")

@@ -114,6 +114,7 @@
 .nf-fundrow>div{min-width:0}
 .nf-logo{flex:none;width:38px;height:38px;border-radius:10px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:1px}
 .nf-logo img{width:28px;height:28px;object-fit:contain;display:block}
+.nf-logo.nf-mark{font-size:13px;font-weight:700;color:#000;letter-spacing:-.02em}
 .nf-logo.nf-ini{background:var(--cream);font-size:13px;font-weight:600;color:var(--mut)}
 .nf-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
 .nf-tag{font-size:11px;font-weight:500;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap;color:#4d453d}
@@ -159,14 +160,16 @@
   var MANAGERS = [
     [/^iShares/i, 'ishares', 'iShares by BlackRock'], [/^HSBC/i, 'hsbc', 'HSBC Asset Management'], [/^Invesco/i, 'invesco', 'Invesco'],
     [/^Schroder/i, 'schroders', 'Schroders'], [/^Franklin/i, 'franklin', 'Franklin Templeton'], [/^WisdomTree/i, 'wisdomtree', 'WisdomTree'],
-    [/^BNP/i, 'bnp', 'BNP Paribas Asset Management'], [/^Baillie/i, 'bailliegifford', 'Baillie Gifford'], [/^Xtrackers/i, 'xtrackers', 'Xtrackers by DWS'],
+    [/^BNP/i, 'bnp', 'BNP Paribas Asset Management'], [/^Baillie/i, '', 'Baillie Gifford', 'BG'], [/^Xtrackers/i, 'xtrackers', 'Xtrackers by Deutsche AM'],
     [/^Royal Mint/i, 'royalmint', 'The Royal Mint'], [/^Wahed/i, 'wahed', 'Wahed'], [/^Saturna/i, 'saturna', 'Saturna Capital'],
     [/Oasis Crescent/i, 'oasis', 'Oasis Crescent'], [/^Mayar/i, 'mayar', 'Mayar Capital']
   ];
-  function manager(f){ for (var i = 0; i < MANAGERS.length; i++) if (MANAGERS[i][0].test(f.name)) return {key:MANAGERS[i][1], name:MANAGERS[i][2]}; return null; }
+  function manager(f){ for (var i = 0; i < MANAGERS.length; i++) if (MANAGERS[i][0].test(f.name)) return {key:MANAGERS[i][1], name:MANAGERS[i][2], mark:MANAGERS[i][3]}; return null; }
   function logo(f){
     var m = manager(f), ini = esc((m ? m.name : f.name).charAt(0));
     if (!m) return '<span class="nf-logo nf-ini" aria-hidden="true">' + ini + '</span>';
+    // A manager whose only logo is a wordmark too wide for the tile shows its own monogram instead.
+    if (!m.key) return '<span class="nf-logo nf-mark" title="' + esc(m.name) + '" role="img" aria-label="' + esc(m.name) + '">' + esc(m.mark || ini) + '</span>';
     return '<span class="nf-logo" title="' + esc(m.name) + '"><img src="' + LOGOS + m.key + '.png" alt="' + esc(m.name) + '" width="28" height="28" loading="lazy" onerror="this.parentNode.className=\'nf-logo nf-ini\';this.parentNode.textContent=\'' + ini + '\'"></span>';
   }
   var COLORS = ['#ff8e0f','#7c3aed','#16804a','#2563eb','#c0392b'];
