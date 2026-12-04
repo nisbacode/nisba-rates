@@ -109,8 +109,7 @@ def main():
             failed.append(key)
             report.append(f"| {key} | none found | |")
             continue
-        if src.get("crop"):
-            best = (cut(best[0], src["crop"]), best[1])
+        best = (cut(best[0], src["crop"]) if src.get("crop") else trim(best[0]), best[1])
         square(best[0]).save(here / f"{key}.png", optimize=True)
         report.append(f"| {key} | {best[1]} | {best[0].size[0]}x{best[0].size[1]} |")
     (here / "logos-report.md").write_text("\n".join(report + log) + "\n")
