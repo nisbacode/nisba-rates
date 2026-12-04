@@ -78,8 +78,8 @@ def cut(img, crop):
 
 
 def square(img):
-    img = img.copy()
-    img.thumbnail((SIZE, SIZE), Image.LANCZOS)
+    k = SIZE / max(img.size)
+    img = img.resize((max(1, round(img.width * k)), max(1, round(img.height * k))), Image.LANCZOS)
     out = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
     out.paste(img, ((SIZE - img.width) // 2, (SIZE - img.height) // 2), img)
     return out
