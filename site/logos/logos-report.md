@@ -1,18 +1,18 @@
 | Logo | Source | Original size |
 |---|---|---|
 | ishares | https://upload.wikimedia.org/wikipedia/commons/d/d8/Logo-ishares_2019.svg | 94x417 |
-| hsbc | https://www.assetmanagement.hsbc.co.uk/apple-touch-icon.png | 180x180 |
-| invesco | https://www.invesco.com/etc.clientlibs/invesco/clientlibs/main/resources/images/apple-touch-icon.png | 180x180 |
+| hsbc | https://www.assetmanagement.hsbc.co.uk/apple-touch-icon.png | 121x61 |
+| invesco | https://www.invesco.com/etc.clientlibs/invesco/clientlibs/main/resources/images/apple-touch-icon.png | 124x80 |
 | schroders | https://www.schroders.com/icons/192.png | 192x192 |
 | franklin | https://www.franklintempleton.co.uk/assets/images/logos/FT_logo_pos_RGB@2x.png | 78x76 |
 | wisdomtree | https://www.wisdomtree.com/images/wisdomtree-logo-navy-2024.png | 495x185 |
 | bnp | https://www.bnpparibas-am.com/en/wp-content/themes/bnpp-global-theme/assets/images/apple-touch-icon.png | 180x180 |
 | xtrackers | https://etf.deutsche-am.com/globalassets/_-shared/logos/logo_xtrackers-by-deutsche-am_amber-white.svg | 118x178 |
-| royalmint | https://www.royalmint.com/Static/img/global/favicons/apple-touch-icon-152x152-precomposed.png | 152x152 |
-| wahed | https://cdn.prod.website-files.com/692951a60766e54470be6c6e/692951a70766e54470be71e9_Group%201700.png | 256x256 |
-| saturna | https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.saturna.com&size=256 | 180x180 |
-| oasis | https://static.wixstatic.com/media/61abf8_ff0444a470234771a96a66f45823b835%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/61abf8_ff0444a470234771a96a66f45823b835%7Emv2.png | 192x192 |
-| mayar | https://images.squarespace-cdn.com/content/v1/6306413c1c33c22c6b08198d/7767716b-71f8-465c-98df-5f2137c527e1/favicon.ico?format=100w | 100x100 |
+| royalmint | https://www.royalmint.com/Static/img/global/favicons/apple-touch-icon-152x152-precomposed.png | 120x129 |
+| wahed | https://cdn.prod.website-files.com/692951a60766e54470be6c6e/692951a70766e54470be71e9_Group%201700.png | 256x162 |
+| saturna | https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.saturna.com&size=256 | 156x156 |
+| oasis | https://static.wixstatic.com/media/61abf8_ff0444a470234771a96a66f45823b835%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/61abf8_ff0444a470234771a96a66f45823b835%7Emv2.png | 86x119 |
+| mayar | https://images.squarespace-cdn.com/content/v1/6306413c1c33c22c6b08198d/7767716b-71f8-465c-98df-5f2137c527e1/favicon.ico?format=100w | 76x74 |
 
 ## Everything tried
 
