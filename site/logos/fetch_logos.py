@@ -33,7 +33,7 @@ def load_image(url):
     data = get(url).content
     if url.lower().split("?")[0].endswith(".svg") or data.lstrip()[:5] in (b"<svg ", b"<?xml"):
         import cairosvg
-        data = cairosvg.svg2png(bytestring=data, output_width=512)
+        data = cairosvg.svg2png(bytestring=data, output_width=2048)
     img = Image.open(io.BytesIO(data))
     return img.convert("RGBA")
 
