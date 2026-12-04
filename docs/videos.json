@@ -1,7 +1,27 @@
 {
- "checked_at": "2026-12-03T08:13:52+00:00",
+ "checked_at": "2026-12-04T15:21:00+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "XLGixte4irA",
+   "title": "Also comment \u201cGuide\u201d to receive a free intro into Halal Investing",
+   "published_at": "2026-12-03T21:21:03Z",
+   "url": "https://www.youtube.com/watch?v=XLGixte4irA",
+   "duration": "PT41S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/XLGixte4irA/hqdefault.jpg",
+   "description": "#foryou #xycba #investing #islamicfinance #london"
+  },
+  {
+   "id": "9_4Fx1q7dAY",
+   "title": "We Tested Wahed's Low, Medium & High-Risk Portfolios, Worth It?",
+   "published_at": "2026-12-03T19:22:30Z",
+   "url": "https://www.youtube.com/watch?v=9_4Fx1q7dAY",
+   "duration": "PT14M26S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/9_4Fx1q7dAY/hqdefault.jpg",
+   "description": "Is Wahed worth it for Muslim investors in the UK?\n\nI invested \u00a3100 into three Wahed portfolios - low, medium and high risk to see how the app works, where the money goes, and what you're actually paying for.\n\nIn this review, I break down Wahed's managed portfolios, its Islamic funds, asset allocatio"
+  },
   {
    "id": "uC8Qbq7bvIM",
    "title": "You go to a Quran teacher to learn Quran. So who's teaching you to invest halal?",
@@ -281,26 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/B342-Yyhfg4/hqdefault.jpg",
    "description": ""
-  },
-  {
-   "id": "MP-PSD9F5DQ",
-   "title": "Halal investing isn\u2019t as complicated as it sounds.",
-   "published_at": "2026-09-20T19:48:02Z",
-   "url": "https://www.youtube.com/watch?v=MP-PSD9F5DQ",
-   "duration": "PT43S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/MP-PSD9F5DQ/hqdefault.jpg",
-   "description": "Halal investing isn\u2019t as complicated as it sounds. You\u2019re investing in the same stock market as everyone else. The difference is simply choosing the right stocks and making sure you stay away from anything haram.                                           #foryou #xycba #muslims #savings #foryou"
-  },
-  {
-   "id": "EMtVvdSOW10",
-   "title": "Why I Regret Buying A Fund That Made Me \u00a39,000",
-   "published_at": "2026-09-17T17:00:26Z",
-   "url": "https://www.youtube.com/watch?v=EMtVvdSOW10",
-   "duration": "PT9M55S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/EMtVvdSOW10/hqdefault.jpg",
-   "description": "In this video we go over the HSBC Islamic Global equity Index Fund, why I started investing in it and my regrets.\n\n\u26a0\ufe0f Disclaimer: This video is for educational purposes only and should not be considered financial advice. Always do your own research before making any investment decisions.\n\n\ud83c\udf10 Learn mo"
   }
  ]
 }
