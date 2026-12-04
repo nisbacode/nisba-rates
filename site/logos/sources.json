@@ -1,0 +1,66 @@
+{
+  "_comment": "Fund manager icons for nisba.co.uk/funds. key -> {domain} (icon read from the manager's homepage) or {url} (a fixed image). Editing this file reruns the 'Fund manager logos' workflow. Which fund gets which logo is set by MANAGERS in site/funds-tool.html. Optional crop [left, top, right, bottom] as fractions of the image keeps just the brand mark from a wide wordmark.",
+  "ishares": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Logo-ishares_2019.svg",
+    "crop": [
+      0,
+      0,
+      0.055,
+      0.65
+    ]
+  },
+  "hsbc": {
+    "domain": "www.assetmanagement.hsbc.co.uk"
+  },
+  "invesco": {
+    "domain": "www.invesco.com"
+  },
+  "schroders": {
+    "domain": "www.schroders.com"
+  },
+  "franklin": {
+    "url": "https://www.franklintempleton.co.uk/assets/images/logos/FT_logo_pos_RGB@2x.png",
+    "crop": [
+      0,
+      0,
+      0.2,
+      1
+    ]
+  },
+  "wisdomtree": {
+    "url": "https://www.wisdomtree.com/images/wisdomtree-logo-navy-2024.png",
+    "crop": [
+      0,
+      0,
+      0.64,
+      0.62
+    ]
+  },
+  "bnp": {
+    "domain": "www.bnpparibas-am.com"
+  },
+  "xtrackers": {
+    "url": "https://etf.deutsche-am.com/globalassets/_-shared/logos/logo_xtrackers-by-deutsche-am_amber-white.svg",
+    "crop": [
+      0,
+      0,
+      0.058,
+      1
+    ]
+  },
+  "royalmint": {
+    "domain": "www.royalmint.com"
+  },
+  "wahed": {
+    "domain": "www.wahed.com"
+  },
+  "saturna": {
+    "domain": "www.saturna.com"
+  },
+  "oasis": {
+    "domain": "www.oasiscrescent.co.uk"
+  },
+  "mayar": {
+    "domain": "www.mayarcapital.com"
+  }
+}
