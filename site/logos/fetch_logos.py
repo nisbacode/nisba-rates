@@ -5,7 +5,7 @@ For each manager it uses the "url" in sources.json if one is given, otherwise th
 largest icon the manager's own homepage declares (apple-touch-icon, icon links,
 web manifest), falling back to Google's favicon service.
 
-Writes site/logos/report.md listing where each logo came from.
+Writes site/logos/logos-report.md listing where each logo came from.
 """
 import io
 import json
@@ -29,7 +29,11 @@ def get(url):
 
 
 def load_image(url):
-    img = Image.open(io.BytesIO(get(url).content))
+    data = get(url).content
+    if url.lower().split("?")[0].endswith(".svg") or data.lstrip()[:5] in (b"<svg ", b"<?xml"):
+        import cairosvg
+        data = cairosvg.svg2png(bytestring=data, output_width=512)
+    img = Image.open(io.BytesIO(data))
     return img.convert("RGBA")
 
 
@@ -56,7 +60,7 @@ def candidates(domain):
         urls.append(f"homepage failed: {type(e).__name__}")
     urls += [urljoin(base, "/apple-touch-icon.png"), urljoin(base, "/favicon.ico")]
     urls.append(f"https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://{domain}&size=256")
-    return list(dict.fromkeys(u for u in urls if not u.lower().endswith(".svg")))
+    return list(dict.fromkeys(urls))
 
 
 def square(img):
@@ -93,7 +97,7 @@ def main():
             continue
         square(best[0]).save(here / f"{key}.png", optimize=True)
         report.append(f"| {key} | {best[1]} | {best[0].size[0]}x{best[0].size[1]} |")
-    (here / "report.md").write_text("\n".join(report + log) + "\n")
+    (here / "logos-report.md").write_text("\n".join(report + log) + "\n")
     print("\n".join(report))
     if failed:
         print("No logo for:", ", ".join(failed))
