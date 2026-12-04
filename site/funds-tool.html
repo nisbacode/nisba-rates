@@ -110,6 +110,11 @@
 .nf-na{color:#b4aa9f;font-size:12.5px}
 .nf-old{color:var(--mut);font-size:12.5px}
 .nf-fund b{display:block;font-weight:600;font-size:14.5px;line-height:1.3}
+.nf-fundrow{display:flex;align-items:flex-start;gap:12px}
+.nf-fundrow>div{min-width:0}
+.nf-logo{flex:none;width:38px;height:38px;border-radius:10px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:1px}
+.nf-logo img{width:28px;height:28px;object-fit:contain;display:block}
+.nf-logo.nf-ini{background:var(--cream);font-size:13px;font-weight:600;color:var(--mut)}
 .nf-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
 .nf-tag{font-size:11px;font-weight:500;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap;color:#4d453d}
 .nf-tag.t-Equity{background:#fff1dc}.nf-tag.t-Sukuk{background:#e7f3ec}.nf-tag.t-Commodity{background:#fff7cc}.nf-tag.t-REIT{background:#e9d4ff}.nf-tag.t-Crypto{background:#e3ecff}.nf-tag.t-Mix{background:#f1e9e0}
@@ -149,6 +154,21 @@
     'https://raw.githubusercontent.com/nisbacode/nisba-rates/main/docs/funds.json',
     'https://cdn.jsdelivr.net/gh/nisbacode/nisba-rates@main/docs/funds.json'
   ];
+  // Fund manager logos (site/logos, fetched by the "Fund manager logos" workflow), matched on the fund name.
+  var LOGOS = (function(){ var s = document.currentScript && document.currentScript.src; return s && /funds-tool\.js/.test(s) ? s.replace(/funds-tool\.js.*$/, 'logos/') : 'https://cdn.jsdelivr.net/gh/nisbacode/nisba-rates@main/site/logos/'; })();
+  var MANAGERS = [
+    [/^iShares/i, 'ishares', 'iShares by BlackRock'], [/^HSBC/i, 'hsbc', 'HSBC Asset Management'], [/^Invesco/i, 'invesco', 'Invesco'],
+    [/^Schroder/i, 'schroders', 'Schroders'], [/^Franklin/i, 'franklin', 'Franklin Templeton'], [/^WisdomTree/i, 'wisdomtree', 'WisdomTree'],
+    [/^BNP/i, 'bnp', 'BNP Paribas Asset Management'], [/^Baillie/i, 'bailliegifford', 'Baillie Gifford'], [/^Xtrackers/i, 'xtrackers', 'Xtrackers by DWS'],
+    [/^Royal Mint/i, 'royalmint', 'The Royal Mint'], [/^Wahed/i, 'wahed', 'Wahed'], [/^Saturna/i, 'saturna', 'Saturna Capital'],
+    [/Oasis Crescent/i, 'oasis', 'Oasis Crescent'], [/^Mayar/i, 'mayar', 'Mayar Capital']
+  ];
+  function manager(f){ for (var i = 0; i < MANAGERS.length; i++) if (MANAGERS[i][0].test(f.name)) return {key:MANAGERS[i][1], name:MANAGERS[i][2]}; return null; }
+  function logo(f){
+    var m = manager(f), ini = esc((m ? m.name : f.name).charAt(0));
+    if (!m) return '<span class="nf-logo nf-ini" aria-hidden="true">' + ini + '</span>';
+    return '<span class="nf-logo" title="' + esc(m.name) + '"><img src="' + LOGOS + m.key + '.png" alt="' + esc(m.name) + '" width="28" height="28" loading="lazy" onerror="this.parentNode.className=\'nf-logo nf-ini\';this.parentNode.textContent=\'' + ini + '\'"></span>';
+  }
   var COLORS = ['#ff8e0f','#7c3aed','#16804a','#2563eb','#c0392b'];
   var $ = function(id){ return document.getElementById(id); };
   var S = { q:'', asset:'', geo:'', plat:'', acc:'', fee:9, ccy:'gbp', sort:'1y', dir:-1, picks:[], open:{} };
@@ -215,7 +235,7 @@
   function filtered(){
     var q = S.q.toLowerCase();
     return funds.filter(function(f){
-      if (q && (f.name + ' ' + f.ticker).toLowerCase().indexOf(q) < 0) return false;
+      if (q && (f.name + ' ' + f.ticker + ' ' + ((manager(f) || {}).name || '')).toLowerCase().indexOf(q) < 0) return false;
       if (S.asset && f.asset_class !== S.asset) return false;
       if (S.geo && f.geo_focus !== S.geo) return false;
       if (S.plat && (f.platforms || []).indexOf(S.plat) < 0) return false;
@@ -255,12 +275,12 @@
       var canPick = f.hist_gbp && f.hist_gbp.length > 2;
       var row = '<tr class="nf-row-main' + (tease ? ' ng-tease ng-t' + (i - G.VISIBLE + 1) + '" aria-hidden="true' : '') + '">' +
         '<td class="c-pick">' + (canPick ? '<input type="checkbox" class="nf-pick" data-t="' + id + '"' + (picked ? ' checked' : '') + ' aria-label="Compare ' + esc(f.name) + '">' : '') + '</td>' +
-        '<td class="c-fund nf-fund"><b>' + esc(f.name) + '</b><div class="nf-meta">' +
+        '<td class="c-fund nf-fund"><div class="nf-fundrow">' + logo(f) + '<div><b>' + esc(f.name) + '</b><div class="nf-meta">' +
           '<span class="nf-tag t-' + esc(f.asset_class) + '">' + esc(f.asset_class === 'Mix' ? 'Multi-asset' : f.asset_class) + '</span>' +
           '<span class="nf-tag">' + esc(f.category) + '</span>' +
           '<span class="nf-tag">' + esc(f.currency) + '</span>' +
           '<span class="nf-tag">' + esc(f.ticker) + '</span>' +
-          (f.factsheet ? '<a class="nf-tag nf-fs" href="' + esc(f.factsheet) + '" target="_blank" rel="noopener">Factsheet ↗</a>' : '') + '</div></td>' +
+          (f.factsheet ? '<a class="nf-tag nf-fs" href="' + esc(f.factsheet) + '" target="_blank" rel="noopener">Factsheet ↗</a>' : '') + '</div></div></div></td>' +
         '<td class="c-1d nf-num" data-l="1D">' + (behind(f) ? '<span class="nf-old" title="Latest price is from ' + esc(shortDate(f.as_of)) + '">*' + esc(shortDate(f.as_of)) + '</span>' : pct(p['1d'])) + '</td>' +
         '<td class="c-1m nf-num" data-l="1M">' + pct(p['1m']) + '</td>' +
         '<td class="c-6m nf-num" data-l="6M">' + pct(p['6m']) + '</td>' +
@@ -270,6 +290,7 @@
         '<td class="c-more"><button type="button" class="nf-more" data-t="' + id + '">' + (S.open[f.ticker] ? 'Hide' : 'More') + '</button></td></tr>';
       if (S.open[f.ticker] && !tease) {
         row += '<tr class="nf-detail"><td colspan="9"><div class="nf-dl">' +
+          '<div><span>Fund manager</span>' + esc((manager(f) || {}).name || 'n/a') + '</div>' +
           '<div><span>Region</span>' + esc(f.geo_focus) + '</div>' +
           '<div><span>Accumulation or income</span>' + esc(f.accumulation_income) + '</div>' +
           '<div><span>Purification needed</span>' + esc(f.purification || 'n/a') + '</div>' +

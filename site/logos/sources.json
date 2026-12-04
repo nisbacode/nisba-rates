@@ -1,0 +1,17 @@
+{
+  "_comment": "Fund manager icons for nisba.co.uk/funds. key -> {domain} (icon read from the manager's homepage) or {url} (a fixed image). Editing this file reruns the 'Fund manager logos' workflow. Which fund gets which logo is set by MANAGERS in site/funds-tool.html.",
+  "ishares": {"domain": "www.ishares.com"},
+  "hsbc": {"domain": "www.assetmanagement.hsbc.co.uk"},
+  "invesco": {"domain": "www.invesco.com"},
+  "schroders": {"domain": "www.schroders.com"},
+  "franklin": {"domain": "www.franklintempleton.co.uk"},
+  "wisdomtree": {"domain": "www.wisdomtree.com"},
+  "bnp": {"domain": "www.bnpparibas-am.com"},
+  "bailliegifford": {"domain": "www.bailliegifford.com"},
+  "xtrackers": {"domain": "etf.dws.com"},
+  "royalmint": {"domain": "www.royalmint.com"},
+  "wahed": {"domain": "www.wahed.com"},
+  "saturna": {"domain": "www.saturna.com"},
+  "oasis": {"domain": "www.oasiscrescent.co.uk"},
+  "mayar": {"domain": "www.mayarcapital.com"}
+}

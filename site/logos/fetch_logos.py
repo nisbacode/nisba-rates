@@ -1,0 +1,100 @@
+"""Downloads each fund manager's icon into site/logos/<key>.png (128x128).
+
+Run by the "Fund manager logos" workflow whenever site/logos/sources.json changes.
+For each manager it uses the "url" in sources.json if one is given, otherwise the
+largest icon the manager's own homepage declares (apple-touch-icon, icon links,
+web manifest), falling back to Google's favicon service.
+
+Writes site/logos/report.md listing where each logo came from.
+"""
+import io
+import json
+import sys
+from pathlib import Path
+from urllib.parse import urljoin
+
+import requests
+from bs4 import BeautifulSoup
+from PIL import Image
+
+here = Path(__file__).parent
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+SIZE = 128
+
+
+def get(url):
+    r = requests.get(url, headers=UA, timeout=20)
+    r.raise_for_status()
+    return r
+
+
+def load_image(url):
+    img = Image.open(io.BytesIO(get(url).content))
+    return img.convert("RGBA")
+
+
+def candidates(domain):
+    base = f"https://{domain}/"
+    urls = []
+    try:
+        page = get(base)
+        soup = BeautifulSoup(page.text, "html.parser")
+        base = page.url
+        for link in soup.find_all("link"):
+            rel = " ".join(link.get("rel") or []).lower()
+            if "icon" in rel and link.get("href"):
+                urls.append(urljoin(base, link["href"]))
+            if rel == "manifest" and link.get("href"):
+                try:
+                    m = get(urljoin(base, link["href"]))
+                    for i in m.json().get("icons", []):
+                        urls.append(urljoin(m.url, i["src"]))
+                except Exception:
+                    pass
+    except Exception as e:
+        print(f"  homepage failed: {e}")
+    urls += [urljoin(base, "/apple-touch-icon.png"), urljoin(base, "/favicon.ico")]
+    urls.append(f"https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://{domain}&size=256")
+    return list(dict.fromkeys(u for u in urls if not u.lower().endswith(".svg")))
+
+
+def square(img):
+    img = img.copy()
+    img.thumbnail((SIZE, SIZE), Image.LANCZOS)
+    out = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
+    out.paste(img, ((SIZE - img.width) // 2, (SIZE - img.height) // 2), img)
+    return out
+
+
+def main():
+    sources = json.loads((here / "sources.json").read_text())
+    report, failed = ["| Logo | Source | Original size |", "|---|---|---|"], []
+    for key, src in sources.items():
+        if key.startswith("_"):
+            continue
+        print(key)
+        best = None
+        for url in ([src["url"]] if src.get("url") else candidates(src["domain"])):
+            try:
+                img = load_image(url)
+            except Exception:
+                continue
+            print(f"  {img.size[0]}x{img.size[1]} {url}")
+            if best is None or img.size[0] > best[0].size[0]:
+                best = (img, url)
+            if img.size[0] >= SIZE and src.get("url") is None and "gstatic" not in url:
+                break
+        if not best:
+            failed.append(key)
+            report.append(f"| {key} | none found | |")
+            continue
+        square(best[0]).save(here / f"{key}.png", optimize=True)
+        report.append(f"| {key} | {best[1]} | {best[0].size[0]}x{best[0].size[1]} |")
+    (here / "report.md").write_text("\n".join(report) + "\n")
+    print("\n".join(report))
+    if failed:
+        print("No logo for:", ", ".join(failed))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

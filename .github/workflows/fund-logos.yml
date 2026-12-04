@@ -1,0 +1,29 @@
+name: Fund manager logos
+
+on:
+  push:
+    paths:
+      - site/logos/sources.json
+      - site/logos/fetch_logos.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pillow
+      - run: python site/logos/fetch_logos.py
+      - name: Commit logos
+        run: |
+          git config user.name "nisba-rates bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/logos/*.png site/logos/report.md
+          git commit -m "Fund manager logos updated" || { echo "nothing to commit"; exit 0; }
+          git push origin HEAD:${GITHUB_REF_NAME}
