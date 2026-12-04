@@ -53,6 +53,7 @@ def candidates(domain):
                     pass
     except Exception as e:
         print(f"  homepage failed: {e}")
+        urls.append(f"homepage failed: {type(e).__name__}")
     urls += [urljoin(base, "/apple-touch-icon.png"), urljoin(base, "/favicon.ico")]
     urls.append(f"https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://{domain}&size=256")
     return list(dict.fromkeys(u for u in urls if not u.lower().endswith(".svg")))
@@ -68,7 +69,7 @@ def square(img):
 
 def main():
     sources = json.loads((here / "sources.json").read_text())
-    report, failed = ["| Logo | Source | Original size |", "|---|---|---|"], []
+    report, failed, log = ["| Logo | Source | Original size |", "|---|---|---|"], [], ["", "## Everything tried", ""]
     for key, src in sources.items():
         if key.startswith("_"):
             continue
@@ -77,8 +78,10 @@ def main():
         for url in ([src["url"]] if src.get("url") else candidates(src["domain"])):
             try:
                 img = load_image(url)
-            except Exception:
+            except Exception as e:
+                log.append(f"- {key}: {url} failed ({type(e).__name__}: {str(e)[:120]})")
                 continue
+            log.append(f"- {key}: {url} {img.size[0]}x{img.size[1]}")
             print(f"  {img.size[0]}x{img.size[1]} {url}")
             if best is None or img.size[0] > best[0].size[0]:
                 best = (img, url)
@@ -90,7 +93,7 @@ def main():
             continue
         square(best[0]).save(here / f"{key}.png", optimize=True)
         report.append(f"| {key} | {best[1]} | {best[0].size[0]}x{best[0].size[1]} |")
-    (here / "report.md").write_text("\n".join(report) + "\n")
+    (here / "report.md").write_text("\n".join(report + log) + "\n")
     print("\n".join(report))
     if failed:
         print("No logo for:", ", ".join(failed))
