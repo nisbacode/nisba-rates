@@ -130,7 +130,7 @@
     var best=pool.slice().sort(function(a,b){return b.rate-a.rate||(a.min||0)-(b.min||0)})[0];
     return {a:best,open:ok.length>0};
   }
-  function tile(kind,res){
+  function tile(kind,res,q){
     if(!res)return '';
     var a=res.a,bank=(rates.banks||{})[a.bank]||{name:a.bank},logo=bank.logo||'';
     if(logo&&logo.indexOf('http')!==0)logo=CDN+logo;
@@ -139,7 +139,9 @@
     var profit=res.open
       ?'About <b>'+gbp(amount*a.rate/100)+'</b> expected profit a year on '+gbp(amount)
       :'Needs at least <b>'+gbp(a.min)+'</b> to open';
-    return '<a class="nh-tile" href="/savings-accounts">'
+    // Send the visitor to the comparison with the same filters and amount, and the account they clicked pinned on top.
+    var href='/savings-accounts?'+q+'&amount='+amount+'&account='+encodeURIComponent(a.id);
+    return '<a class="nh-tile" href="'+href+'">'
       +'<span class="nh-kind">'+kind+'</span>'
       +'<div class="nh-rate"><span data-count="'+a.rate+'">'+parts[0]+'.'+parts[1]+'</span><small>%</small></div>'
       +'<div class="nh-sub">expected profit rate</div>'
@@ -163,11 +165,12 @@
     if(!rates)return;
     var acc=rates.accounts.filter(function(a){return !a.stale&&typeof a.rate==='number'});
     var f=function(fn){return acc.filter(fn)};
-    var html=tile('Easy access',pick(f(function(a){return a.type==='easy'&&!a.isa})))
-      +tile('Notice',pick(f(function(a){return a.type==='notice'&&!a.isa})))
-      +tile('1 year fixed',pick(f(function(a){return a.type==='fixed'&&!a.isa&&a.term_months===12})))
-      +tile('Cash ISA',pick(f(function(a){return a.isa})));
+    var html=tile('Easy access',pick(f(function(a){return a.type==='easy'&&!a.isa})),'type=easy&isa=non')
+      +tile('Notice',pick(f(function(a){return a.type==='notice'&&!a.isa})),'type=notice&isa=non')
+      +tile('1 year fixed',pick(f(function(a){return a.type==='fixed'&&!a.isa&&a.term_months===12})),'type=fixed&isa=non&term=12')
+      +tile('Cash ISA',pick(f(function(a){return a.isa})),'type=all&isa=isa');
     $('nh-tiles').innerHTML=html;countUp($('nh-tiles'));
+    $('nh-savbtn').href='/savings-accounts?amount='+amount;
   }
   function spark(h,up){
     if(!h||h.length<2)return '<span></span>';

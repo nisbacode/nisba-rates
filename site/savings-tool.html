@@ -120,6 +120,8 @@
 .nr-card:hover{box-shadow:0 10px 30px rgba(30,30,30,.07);transform:translateY(-1px)}
 .nr-card.best{border:2px solid var(--o)}
 .nr-card.off{opacity:.55}
+.nr-card.pick{border:2px solid var(--o);box-shadow:0 0 0 5px rgba(255,140,0,.14)}
+.nr-tag.pick{background:#fff1dd;border-color:#ffd9a6;color:#7a3d00;font-weight:600}
 .nr-logo{width:72px;height:48px;display:flex;align-items:center;justify-content:center}
 .nr-logo img{max-width:72px;max-height:48px;object-fit:contain}
 .nr-name{min-width:0}
@@ -189,6 +191,18 @@
   var data = null;
   var btnStyle = (location.search.match(/[?&]nr-btn=(purple|tint|orangeline)/) || [])[1];
   $('nr-app').classList.add('btn-' + (btnStyle || 'tint'));
+  // Links from the home page tiles carry the filters, amount and the account clicked,
+  // e.g. ?type=easy&isa=non&amount=10000&account=gatehouse-easy. That account is pinned
+  // to the top and highlighted until the visitor changes a filter.
+  var qs = {};
+  location.search.replace(/^\?/, '').split('&').forEach(function(kv){
+    if (!kv) return; var i = kv.indexOf('=');
+    try { qs[decodeURIComponent(i < 0 ? kv : kv.slice(0, i))] = decodeURIComponent(i < 0 ? '' : kv.slice(i + 1)); } catch(e){}
+  });
+  var focusId = qs.account || null, focusShown = false;
+  if (/^(all|easy|notice|fixed)$/.test(qs.type || '')) state.type = qs.type;
+  if (/^(all|isa|non)$/.test(qs.isa || '')) state.isa = qs.isa;
+  if (/^(3|6|12|24|36|60)$/.test(qs.term || '')) state.term = Number(qs.term);
 
   // Analytics: send events to GA4 (gtag from Kajabi's GA integration) and to the GTM dataLayer.
   function track(name, params){
@@ -271,9 +285,9 @@
     order.forEach(function(k){
       var v = groups[k].slice().sort(function(x, y){
         var ex = eligible(x) ? 1 : 0, ey = eligible(y) ? 1 : 0;
-        return (ex - ey) || (y.rate - x.rate);
+        return (ex - ey) || ((y.id === focusId) - (x.id === focusId)) || (y.rate - x.rate);
       });
-      if (state.elig && eligible(v[0])) return;
+      if (state.elig && eligible(v[0]) && !v.some(function(o){ return o.id === focusId; })) return;
       var lead = Object.create(v[0]);
       lead.others = v.slice(1);
       list.push(lead);
@@ -286,6 +300,12 @@
       return y.rate - x.rate;
     });
 
+    if (focusId){
+      var fi = -1;
+      list.forEach(function(a, i){ if (fi < 0 && (a.id === focusId || a.others.some(function(o){ return o.id === focusId; }))) fi = i; });
+      if (fi > 0) list.unshift(list.splice(fi, 1)[0]);
+      if (fi < 0) focusId = null;
+    }
     var openable = list.filter(function(a){ return !eligible(a); });
     var top = openable.length ? openable.slice().sort(function(a,b){ return b.rate - a.rate; })[0] : null;
     // Count every listing, including the same account offered in more than one place.
@@ -321,7 +341,9 @@
       if (a.stale) note = '<span class="nr-stale">Rate last confirmed ' + (a.last_verified ? new Date(a.last_verified).toLocaleDateString('en-GB',{day:'numeric',month:'short'}) : 'recently') + '. Check with the provider.</span>';
       else if (a.checked_by_hand) note = '<span class="nr-stale">Checked by hand on ' + new Date(a.last_verified).toLocaleDateString('en-GB',{day:'numeric',month:'short'}) + '</span>';
       var tease = locked && i >= G.VISIBLE ? ' ng-tease ng-t' + (i - G.VISIBLE + 1) + '" aria-hidden="true' : '';
-      return '<div class="nr-card' + (why ? ' off' : '') + (best ? ' best' : '') + tease + '">' +
+      var picked = focusId && i === 0;
+      if (picked) tags = '<span class="nr-tag pick">You picked this</span>' + tags;
+      return '<div class="nr-card' + (why ? ' off' : '') + (best ? ' best' : '') + (picked ? ' pick' : '') + tease + '"' + (picked ? ' id="nr-pick"' : '') + '>' +
         '<div class="nr-logo">' + (b.logo ? '<img loading="lazy" alt="' + esc(b.name) + '" src="' + (/^https?:/.test(b.logo) ? '' : ASSETS) + esc(b.logo) + '">' : '') + '</div>' +
         '<div class="nr-name"><p class="nr-bank">' + esc(b.name) + '</p><p class="nr-acc">' + esc(a.name) + '</p><div class="nr-tags">' + tags + '</div></div>' +
         '<div class="nr-rate"><b>' + a.rate.toFixed(2) + '%</b><span>Expected profit rate (AER)</span>' + note + '</div>' +
@@ -339,6 +361,13 @@
     if (locked) html += G.html('savings', total, 'matching accounts', 'You are seeing the top ' + G.VISIBLE + '. Pop in your email to see every account that matches, and we will tell you when rates move.');
     else if (list.length > shown.length) html += '<button type="button" class="nr-more" id="nr-more">Show all ' + list.length + ' accounts</button>';
     $('nr-list').innerHTML = html;
+    var pk = $('nr-pick');
+    if (pk && !focusShown){
+      focusShown = true;
+      track('nr_from_home', {account: focusId, account_type: state.type, amount: state.amount});
+      var r = pk.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) setTimeout(function(){ pk.scrollIntoView({behavior: 'smooth', block: 'center'}); }, 150);
+    }
     var more = $('nr-more');
     if (more) more.onclick = function(){ state.showAll = true; track('nr_show_all', {count: list.length}); render(); };
   }
@@ -347,7 +376,7 @@
     $(id).addEventListener('click', function(e){
       var b = e.target.closest('button'); if (!b) return;
       [].forEach.call(this.children, function(x){ x.classList.toggle('on', x === b); });
-      state[key] = num ? Number(b.dataset.v) : b.dataset.v; state.showAll = false; render();
+      state[key] = num ? Number(b.dataset.v) : b.dataset.v; state.showAll = false; focusId = null; render();
       track('nr_filter', {filter: key, value: b.dataset.v});
     });
   }
@@ -409,15 +438,23 @@
     var raw = this.value.replace(/[^\d]/g, '');
     var n = Number(raw);
     this.value = raw ? n.toLocaleString('en-GB') : '';
+    focusId = null;
     setAmount(n, true);
     clearTimeout(amtTimer);
     amtTimer = setTimeout(function(){ track('nr_filter', {filter: 'amount', value: String(state.amount)}); }, 1500);
   });
-  $('nr-term').addEventListener('change', function(){ state.term = Number(this.value); state.showAll = false; render(); track('nr_filter', {filter: 'term', value: this.value}); });
-  $('nr-sort').addEventListener('change', function(){ state.sort = this.value; render(); track('nr_filter', {filter: 'sort', value: this.value}); });
-  $('nr-elig').addEventListener('change', function(){ state.elig = this.checked; state.showAll = false; render(); track('nr_filter', {filter: 'only_openable', value: String(this.checked)}); });
+  $('nr-term').addEventListener('change', function(){ state.term = Number(this.value); state.showAll = false; focusId = null; render(); track('nr_filter', {filter: 'term', value: this.value}); });
+  $('nr-sort').addEventListener('change', function(){ state.sort = this.value; focusId = null; render(); track('nr_filter', {filter: 'sort', value: this.value}); });
+  $('nr-elig').addEventListener('change', function(){ state.elig = this.checked; state.showAll = false; focusId = null; render(); track('nr_filter', {filter: 'only_openable', value: String(this.checked)}); });
   if (window.NisbaGate) window.NisbaGate.onUnlock(function(){ state.showAll = true; render(); });
-  setAmount(10000);
+  ['nr-type', 'nr-isa'].forEach(function(id){
+    var key = id === 'nr-type' ? 'type' : 'isa';
+    [].forEach.call($(id).children, function(x){ x.classList.toggle('on', x.dataset.v === state[key]); });
+  });
+  if (state.term !== 999) $('nr-term').value = String(state.term);
+  if (state.isa !== 'all' || state.term !== 999) { $('nr-toggle').setAttribute('aria-expanded', 'true'); $('nr-extra').hidden = false; }
+  var startAmt = Number(String(qs.amount || '').replace(/[^\d]/g, ''));
+  setAmount(startAmt > 0 ? startAmt : 10000);
   load();
 })();
 </script>
