@@ -1,7 +1,27 @@
 {
- "checked_at": "2026-12-08T19:03:05+00:00",
+ "checked_at": "2026-12-09T21:41:43+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "rPNh1V_b7nE",
+   "title": "Why not just pick one great company?",
+   "published_at": "2026-12-09T19:02:39Z",
+   "url": "https://www.youtube.com/watch?v=rPNh1V_b7nE",
+   "duration": "PT1M12S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/rPNh1V_b7nE/hqdefault.jpg",
+   "description": "Diversification explained simply, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
+  {
+   "id": "R3_udbklXRM",
+   "title": "Investing isn't set and forget",
+   "published_at": "2026-12-08T19:03:03Z",
+   "url": "https://www.youtube.com/watch?v=R3_udbklXRM",
+   "duration": "PT1M9S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/R3_udbklXRM/hqdefault.jpg",
+   "description": "See how the Hassan family review their investments over time, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "XLGixte4irA",
    "title": "Also comment \u201cGuide\u201d to receive a free intro into Halal Investing",
@@ -280,26 +300,6 @@
    "duration": "PT51S",
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/9p2Cu_1aV1A/hqdefault.jpg",
-   "description": ""
-  },
-  {
-   "id": "HOMrDTCFu20",
-   "title": "Comment NISBA for our free guide on HALAL investing.#foryou #xybcaa# #muslimtiktok #savings",
-   "published_at": "2026-09-24T22:28:04Z",
-   "url": "https://www.youtube.com/watch?v=HOMrDTCFu20",
-   "duration": "PT52S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/HOMrDTCFu20/hqdefault.jpg",
-   "description": ""
-  },
-  {
-   "id": "B342-Yyhfg4",
-   "title": "Investment timeline Is crucial in allocation,      #foryou #islamicfinance #investing #finance",
-   "published_at": "2026-09-23T19:59:22Z",
-   "url": "https://www.youtube.com/watch?v=B342-Yyhfg4",
-   "duration": "PT42S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/B342-Yyhfg4/hqdefault.jpg",
    "description": ""
   }
  ]
