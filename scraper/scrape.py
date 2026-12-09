@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 import urllib.parse
 import sys
@@ -293,6 +294,9 @@ def raisin_affiliate_link(link: str) -> str:
     return RAISIN_AFFILIATE + "?u=" + urllib.parse.quote(target, safe="")
 
 def main() -> int:
+    # REBUILD_ONLY=1 (set by the workflow when accounts.json is pushed, e.g. by the morning Raisin check):
+    # rebuild rates.json from accounts.json and keep the bank rates read at 06:00, without visiting the banks again.
+    rebuild_only = os.environ.get("REBUILD_ONLY") == "1"
     cfg = json.loads(CONFIG.read_text())
     prev = {}
     if OUT.exists():
@@ -331,6 +335,13 @@ def main() -> int:
                 problems.append(f"- **{cfg['banks'][acc['bank']]['name']} ({acc['platform']}) {acc['name']}** `{acc['id']}`: checked by hand {age} days ago. Check {acc['link']} and update `rate` and `checked` in accounts.json")
             out_accounts.append(rec)
             continue
+        if rebuild_only and old:
+            for k in ("rate", "last_verified", "rate_changed", "stale", "stale_since", "previous_rate"):
+                if k in old:
+                    rec[k] = old[k]
+            # anything stale here was already reported by the morning check, so it is not reported again
+            out_accounts.append(rec)
+            continue
         try:
             rate = read_rate(acc, raisin_pages)
             if rate is None:
@@ -365,8 +376,8 @@ def main() -> int:
                 new_found[f"raisin:{pid}"] = f"- New on Raisin ({slug}): `{pid}` {o.get('name')} at {o['rate']}%"
                 notes.append(f"- New on Raisin ({slug}): `{pid}` {o.get('name')} at {o['rate']}% (not on the site yet; add it to accounts.json if it is Islamic)")
 
-    # New Islamic-bank products on Prosper that we do not list yet.
-    if any(a["source"]["kind"] == "prosper" for a in cfg["accounts"]):
+    # New Islamic-bank products on Prosper that we do not list yet (full check only).
+    if not rebuild_only and any(a["source"]["kind"] == "prosper" for a in cfg["accounts"]):
         try:
             known_p = {a["source"]["page"].rstrip("/").split("/")[-1] for a in cfg["accounts"] if a["source"]["kind"] == "prosper"}
             for s in sorted(prosper_listed() - known_p):
@@ -395,7 +406,8 @@ def main() -> int:
     if notes:
         report += ["## Changes and new products\n", *notes, ""]
     REPORT.write_text("\n".join(report))
-    alert_new(new_found, today)
+    if not rebuild_only:
+        alert_new(new_found, today)
     print("\n".join(report))
     return 1 if problems else 0
 

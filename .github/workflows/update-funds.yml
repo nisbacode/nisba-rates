@@ -3,6 +3,11 @@ name: Daily fund check
 on:
   schedule:
     - cron: "20 6 * * *"   # 6:20am UK in winter, 7:20am in summer; refreshes every fund daily (premium Alpha Vantage key)
+  push:
+    branches: [main]
+    paths:
+      - funds/ft_prices.json   # e.g. the morning FT price check
+      - funds/funds.json
   workflow_dispatch:
     inputs:
       calls:
