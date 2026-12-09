@@ -3,11 +3,12 @@
   "alr-12m": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://www.alrayanbank.co.uk/savings/fixed-term",
    "min": 10000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 5.28,
+   "rate": 5.35,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -15,6 +16,7 @@
   "alr-24m": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://www.alrayanbank.co.uk/savings/fixed-term",
    "min": 10000,
    "name": "24 Month Fixed Term Deposit",
    "notice_days": null,
@@ -27,6 +29,7 @@
   "alr-36m-eac": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://www.alrayanbank.co.uk/savings/fixed-term",
    "min": 10000,
    "name": "Educate A Child International 36 Month Fixed Term Deposit",
    "notice_days": null,
@@ -39,6 +42,7 @@
   "alr-everyday": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://www.alrayanbank.co.uk/savings/instant-access",
    "min": 10000,
    "name": "Everyday Saver",
    "notice_days": null,
@@ -51,6 +55,7 @@
   "blme-90n": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/notice-account/",
    "min": 10000,
    "name": "90 Day Notice Account",
    "notice_days": 90,
@@ -63,11 +68,12 @@
   "blme-pd-12m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 1 Year",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 5.1,
+   "rate": 5.3,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -75,6 +81,7 @@
   "blme-pd-18m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 18 Month",
    "notice_days": null,
@@ -87,6 +94,7 @@
   "blme-pd-24m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 2 Year",
    "notice_days": null,
@@ -99,6 +107,7 @@
   "blme-pd-36m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 3 Year",
    "notice_days": null,
@@ -111,6 +120,7 @@
   "blme-pd-3m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 3 Month",
    "notice_days": null,
@@ -123,6 +133,7 @@
   "blme-pd-48m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 4 Year",
    "notice_days": null,
@@ -135,6 +146,7 @@
   "blme-pd-60m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 5 Year",
    "notice_days": null,
@@ -147,11 +159,12 @@
   "blme-pd-6m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 6 Month",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 4.6,
+   "rate": 4.7,
    "stale": false,
    "term_months": 6,
    "type": "fixed"
@@ -159,6 +172,7 @@
   "blme-pd-84m": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://www.blme.com/products-and-services/savings/premier-deposit-account/",
    "min": 1000,
    "name": "Premier Deposit 7 Year",
    "notice_days": null,
@@ -171,11 +185,12 @@
   "gh-120n": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/notice-accounts/120-day-notice-account",
    "min": 500,
    "name": "120 Day Notice Account",
    "notice_days": 120,
    "platform": "Direct",
-   "rate": 3.5,
+   "rate": 4.55,
    "stale": false,
    "term_months": 4,
    "type": "notice"
@@ -183,11 +198,12 @@
   "gh-95n": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/notice-accounts/95-day-notice-account",
    "min": 500,
    "name": "95 Day Notice Account",
    "notice_days": 95,
    "platform": "Direct",
-   "rate": 3.4,
+   "rate": 4.5,
    "stale": false,
    "term_months": 3,
    "type": "notice"
@@ -195,11 +211,12 @@
   "gh-community-12m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/1-year-fixed-term-community-saver",
    "min": 1000,
    "name": "1 Year Community Saver",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 4.15,
+   "rate": 5.0,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -207,6 +224,7 @@
   "gh-easy": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/easy-access/easy-access-account",
    "min": 1,
    "name": "Easy Access Account",
    "notice_days": null,
@@ -219,11 +237,12 @@
   "gh-isa-12m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/1-year-fixed-term-cash-isa",
    "min": 1000,
    "name": "1 Year Woodland Cash ISA",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.75,
+   "rate": 5.0,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -231,11 +250,12 @@
   "gh-isa-18m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/18-month-fixed-term-cash-isa",
    "min": 1000,
    "name": "18 Month Woodland Cash ISA",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.6,
+   "rate": 5.0,
    "stale": false,
    "term_months": 18,
    "type": "fixed"
@@ -243,11 +263,12 @@
   "gh-isa-24m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/2-year-fixed-term-cash-isa",
    "min": 1000,
    "name": "2 Year Woodland Cash ISA",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.6,
+   "rate": 5.1,
    "stale": false,
    "term_months": 24,
    "type": "fixed"
@@ -255,6 +276,7 @@
   "gh-isa-36m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/3-year-fixed-term-cash-isa",
    "min": 1000,
    "name": "3 Year Woodland Cash ISA",
    "notice_days": null,
@@ -267,6 +289,7 @@
   "gh-isa-48m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/4-year-fixed-term-cash-isa",
    "min": 1000,
    "name": "4 Year Woodland Cash ISA",
    "notice_days": null,
@@ -279,11 +302,12 @@
   "gh-isa-60m": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/5-year-fixed-term-cash-isa",
    "min": 1000,
    "name": "5 Year Woodland Cash ISA",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.75,
+   "rate": 5.2,
    "stale": false,
    "term_months": 60,
    "type": "fixed"
@@ -291,6 +315,7 @@
   "gh-isa-easy": {
    "bank": "Gatehouse Bank",
    "isa": true,
+   "link": "https://gatehousebank.com/personal/savings/cash-isa/easy-access-cash-isa",
    "min": 1,
    "name": "Easy Access Cash ISA",
    "notice_days": null,
@@ -303,11 +328,12 @@
   "gh-wood-12m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/1-year-fixed-term-deposit",
    "min": 1000,
    "name": "1 Year Woodland Saver",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 4.2,
+   "rate": 5.05,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -315,11 +341,12 @@
   "gh-wood-18m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/18-month-fixed-term-deposit",
    "min": 1000,
    "name": "18 Month Woodland Saver",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.85,
+   "rate": 5.1,
    "stale": false,
    "term_months": 18,
    "type": "fixed"
@@ -327,11 +354,12 @@
   "gh-wood-24m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/2-year-fixed-term-deposit",
    "min": 1000,
    "name": "2 Year Woodland Saver",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.85,
+   "rate": 5.15,
    "stale": false,
    "term_months": 24,
    "type": "fixed"
@@ -339,6 +367,7 @@
   "gh-wood-36m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/3-year-fixed-term-deposit",
    "min": 1000,
    "name": "3 Year Woodland Saver",
    "notice_days": null,
@@ -351,6 +380,7 @@
   "gh-wood-48m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/4-year-fixed-term-deposit",
    "min": 1000,
    "name": "4 Year Woodland Saver",
    "notice_days": null,
@@ -363,11 +393,12 @@
   "gh-wood-60m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/5-year-fixed-term-deposit",
    "min": 1000,
    "name": "5 Year Woodland Saver",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 3.9,
+   "rate": 5.2,
    "stale": false,
    "term_months": 60,
    "type": "fixed"
@@ -375,6 +406,7 @@
   "gh-wood-6m": {
    "bank": "Gatehouse Bank",
    "isa": false,
+   "link": "https://gatehousebank.com/personal/savings/fixed-term-deposits/6-month-fixed-term-deposit",
    "min": 1000,
    "name": "6 Month Woodland Saver",
    "notice_days": null,
@@ -387,11 +419,12 @@
   "hbz-12m": {
    "bank": "Habib Bank Zurich",
    "isa": false,
+   "link": "https://www.habibbank.com/gb/our-services/edeposits/hbz-sirat-edeposit/",
    "min": 5000,
    "name": "HBZ Sirat eDeposit 1 Year",
    "notice_days": null,
    "platform": "Direct",
-   "rate": 4.75,
+   "rate": 5.31,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -399,6 +432,7 @@
   "hbz-24m": {
    "bank": "Habib Bank Zurich",
    "isa": false,
+   "link": "https://www.habibbank.com/gb/our-services/edeposits/hbz-sirat-edeposit/",
    "min": 5000,
    "name": "HBZ Sirat eDeposit 2 Year",
    "notice_days": null,
@@ -411,6 +445,7 @@
   "hbz-36m": {
    "bank": "Habib Bank Zurich",
    "isa": false,
+   "link": "https://www.habibbank.com/gb/our-services/edeposits/hbz-sirat-edeposit/",
    "min": 5000,
    "name": "HBZ Sirat eDeposit 3 Year",
    "notice_days": null,
@@ -423,6 +458,7 @@
   "hbz-60m": {
    "bank": "Habib Bank Zurich",
    "isa": false,
+   "link": "https://www.habibbank.com/gb/our-services/edeposits/hbz-sirat-edeposit/",
    "min": 5000,
    "name": "HBZ Sirat eDeposit 5 Year",
    "notice_days": null,
@@ -435,6 +471,7 @@
   "hbz-6m": {
    "bank": "Habib Bank Zurich",
    "isa": false,
+   "link": "https://www.habibbank.com/gb/our-services/edeposits/hbz-sirat-edeposit/",
    "min": 5000,
    "name": "HBZ Sirat eDeposit 6 Month",
    "notice_days": null,
@@ -447,11 +484,25 @@
   "pr-alrayan-bank-1-year-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-1-year-fixed-term-deposit",
    "min": 1000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.8,
+   "rate": 5.22,
+   "stale": false,
+   "term_months": 12,
+   "type": "fixed"
+  },
+  "pr-alrayan-bank-1-year-fixed-term-deposit-new-customers-only": {
+   "bank": "Al Rayan Bank",
+   "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-1-year-fixed-term-deposit-new-customers-only",
+   "min": 10000,
+   "name": "12 Month Fixed Term Deposit (new Prosper customers)",
+   "notice_days": null,
+   "platform": "Prosper",
+   "rate": 5.4,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -459,6 +510,7 @@
   "pr-alrayan-bank-2-year-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-2-year-fixed-term-deposit",
    "min": 1000,
    "name": "24 Month Fixed Term Deposit",
    "notice_days": null,
@@ -471,6 +523,7 @@
   "pr-alrayan-bank-3-year-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-3-year-fixed-term-deposit",
    "min": 1000,
    "name": "36 Month Fixed Term Deposit",
    "notice_days": null,
@@ -483,6 +536,7 @@
   "pr-alrayan-bank-5-year-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-5-year-fixed-term-deposit",
    "min": 1000,
    "name": "60 Month Fixed Term Deposit",
    "notice_days": null,
@@ -495,11 +549,12 @@
   "pr-alrayan-bank-6-month-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-6-month-fixed-term-deposit",
    "min": 1000,
    "name": "6 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.32,
+   "rate": 4.74,
    "stale": false,
    "term_months": 6,
    "type": "fixed"
@@ -507,11 +562,12 @@
   "pr-alrayan-bank-6-month-fixed-term-deposit-new-customers-only": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-6-month-fixed-term-deposit-new-customers-only",
    "min": 10000,
    "name": "6 Month Fixed Term Deposit (new Prosper customers)",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.7,
+   "rate": 4.86,
    "stale": false,
    "term_months": 6,
    "type": "fixed"
@@ -519,11 +575,25 @@
   "pr-alrayan-bank-9-month-fixed-term-deposit": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-9-month-fixed-term-deposit",
    "min": 1000,
    "name": "9 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.3,
+   "rate": 4.75,
+   "stale": false,
+   "term_months": 9,
+   "type": "fixed"
+  },
+  "pr-alrayan-bank-9-month-fixed-term-deposit-new-customers-only": {
+   "bank": "Al Rayan Bank",
+   "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-9-month-fixed-term-deposit-new-customers-only",
+   "min": 10000,
+   "name": "9 Month Fixed Term Deposit (new Prosper customers)",
+   "notice_days": null,
+   "platform": "Prosper",
+   "rate": 4.86,
    "stale": false,
    "term_months": 9,
    "type": "fixed"
@@ -531,6 +601,7 @@
   "pr-alrayan-bank-easy-access": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Falrayan-bank-easy-access",
    "min": 1000,
    "name": "Easy Access Account",
    "notice_days": null,
@@ -543,11 +614,12 @@
   "pr-blme-1-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-1-year-fixed-term-deposit",
    "min": 1000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.9,
+   "rate": 5.1,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -555,6 +627,7 @@
   "pr-blme-18-month-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-18-month-fixed-term-deposit",
    "min": 1000,
    "name": "18 Month Fixed Term Deposit",
    "notice_days": null,
@@ -567,6 +640,7 @@
   "pr-blme-2-month-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-2-month-fixed-term-deposit",
    "min": 1000,
    "name": "2 Month Fixed Term Deposit",
    "notice_days": null,
@@ -579,6 +653,7 @@
   "pr-blme-2-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-2-year-fixed-term-deposit-",
    "min": 1000,
    "name": "24 Month Fixed Term Deposit",
    "notice_days": null,
@@ -591,6 +666,7 @@
   "pr-blme-3-month-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-3-month-fixed-term-deposit",
    "min": 1000,
    "name": "3 Month Fixed Term Deposit",
    "notice_days": null,
@@ -603,6 +679,7 @@
   "pr-blme-3-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-3-year-fixed-term-deposit",
    "min": 1000,
    "name": "36 Month Fixed Term Deposit",
    "notice_days": null,
@@ -615,6 +692,7 @@
   "pr-blme-4-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-4-year-fixed-term-deposit",
    "min": 1000,
    "name": "48 Month Fixed Term Deposit",
    "notice_days": null,
@@ -627,6 +705,7 @@
   "pr-blme-5-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-5-year-fixed-term-deposit",
    "min": 1000,
    "name": "60 Month Fixed Term Deposit",
    "notice_days": null,
@@ -639,11 +718,12 @@
   "pr-blme-6-month-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-6-month-fixed-term-deposit",
    "min": 1000,
    "name": "6 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.4,
+   "rate": 4.5,
    "stale": false,
    "term_months": 6,
    "type": "fixed"
@@ -651,6 +731,7 @@
   "pr-blme-7-year-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-7-year-fixed-term-deposit",
    "min": 1000,
    "name": "84 Month Fixed Term Deposit",
    "notice_days": null,
@@ -663,11 +744,12 @@
   "pr-blme-9-month-fixed-term-deposit": {
    "bank": "BLME",
    "isa": false,
+   "link": "https://go.prosper.co.uk/US7p/518rq52v?af_web_dp=https%3A%2F%2Fwww.prosper.co.uk%2Fsavings%2Fblme-9-month-fixed-term-deposit",
    "min": 1000,
    "name": "9 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Prosper",
-   "rate": 4.37,
+   "rate": 4.47,
    "stale": false,
    "term_months": 9,
    "type": "fixed"
@@ -675,6 +757,7 @@
   "rz-AHL001": {
    "bank": "Kuwait Finance House",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fkuwait-finance-house-plc%2FAHL001%2F",
    "min": 1000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
@@ -687,6 +770,7 @@
   "rz-AHL004": {
    "bank": "Kuwait Finance House",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fkuwait-finance-house-plc%2FAHL004%2F",
    "min": 1000,
    "name": "6 Month Fixed Term Deposit",
    "notice_days": null,
@@ -699,6 +783,7 @@
   "rz-AHL009": {
    "bank": "Kuwait Finance House",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fkuwait-finance-house-plc%2FAHL009%2F",
    "min": 1000,
    "name": "9 Month Fixed Term Deposit",
    "notice_days": null,
@@ -711,6 +796,7 @@
   "rz-ALR001": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR001%2F",
    "min": 1000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
@@ -723,6 +809,7 @@
   "rz-ALR002": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR002%2F",
    "min": 1000,
    "name": "24 Month Fixed Term Deposit",
    "notice_days": null,
@@ -735,6 +822,7 @@
   "rz-ALR003": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR003%2F",
    "min": 1000,
    "name": "36 Month Fixed Term Deposit",
    "notice_days": null,
@@ -747,6 +835,7 @@
   "rz-ALR005": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR005%2F",
    "min": 1000,
    "name": "60 Month Fixed Term Deposit",
    "notice_days": null,
@@ -759,11 +848,12 @@
   "rz-ALR006": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR006%2F",
    "min": 1000,
    "name": "6 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Raisin",
-   "rate": 4.37,
+   "rate": 4.8,
    "stale": false,
    "term_months": 6,
    "type": "fixed"
@@ -771,11 +861,12 @@
   "rz-ALR007": {
    "bank": "Al Rayan Bank",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fal-rayan-bank%2FALR007%2F",
    "min": 1000,
    "name": "9 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Raisin",
-   "rate": 4.35,
+   "rate": 4.8,
    "stale": false,
    "term_months": 9,
    "type": "fixed"
@@ -783,11 +874,12 @@
   "rz-QIB001": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB001%2F",
    "min": 1000,
    "name": "12 Month Fixed Term Deposit",
    "notice_days": null,
    "platform": "Raisin",
-   "rate": 4.95,
+   "rate": 5.3,
    "stale": false,
    "term_months": 12,
    "type": "fixed"
@@ -795,6 +887,7 @@
   "rz-QIB002": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB002%2F",
    "min": 1000,
    "name": "24 Month Fixed Term Deposit",
    "notice_days": null,
@@ -807,6 +900,7 @@
   "rz-QIB003": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB003%2F",
    "min": 1000,
    "name": "6 Month Fixed Term Deposit",
    "notice_days": null,
@@ -819,6 +913,7 @@
   "rz-QIB007": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB007%2F",
    "min": 1000,
    "name": "3 Month Fixed Term Deposit",
    "notice_days": null,
@@ -831,11 +926,12 @@
   "rz-QIB122": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB122%2F",
    "min": 1000,
    "name": "95 Day Notice Account",
    "notice_days": 95,
    "platform": "Raisin",
-   "rate": 4.3,
+   "rate": 4.55,
    "stale": false,
    "term_months": 3,
    "type": "notice"
@@ -843,11 +939,12 @@
   "rz-QIB125": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB125%2F",
    "min": 1000,
    "name": "31 Day Notice Account",
    "notice_days": 31,
    "platform": "Raisin",
-   "rate": 4.2,
+   "rate": 4.4,
    "stale": false,
    "term_months": 1,
    "type": "notice"
@@ -855,6 +952,7 @@
   "rz-QIB199": {
    "bank": "QIB (UK)",
    "isa": false,
+   "link": "https://raisin-uk.pxf.io/c/8107925/941068/12683?u=https%3A%2F%2Fwww.raisin.com%2Fen-gb%2Fbank%2Fqib%2FQIB199%2F",
    "min": 1000,
    "name": "Easy Access Account",
    "notice_days": null,
@@ -928,7 +1026,7 @@
    "category": "ETF",
    "currency": "GBP",
    "fee": 0.4,
-   "name": "HSBC International Funds ICAV - International Sukuk UCITS ETF",
+   "name": "HSBC Global Sukuk UCITS ETF (USD, accumulating, GBP-traded line)",
    "platforms": [
     "AjBell",
     "Trading212",
@@ -941,7 +1039,7 @@
    "category": "ETF",
    "currency": "USD",
    "fee": 0.4,
-   "name": "HSBC International Funds ICAV - International Sukuk UCITS ETF",
+   "name": "HSBC Global Sukuk UCITS ETF (USD, accumulating)",
    "platforms": [
     "AjBell",
     "Trading212",
@@ -1497,7 +1595,7 @@
    ]
   }
  },
- "funds_checked_at": "2026-11-25T09:30:12+00:00",
- "rates_checked_at": "2026-11-25T09:27:24+00:00",
- "taken_at": "2026-11-25T10:03:35+00:00"
+ "funds_checked_at": "2026-12-08T09:46:23+00:00",
+ "rates_checked_at": "2026-12-08T09:47:44+00:00",
+ "taken_at": "2026-12-08T10:22:48+00:00"
 }
