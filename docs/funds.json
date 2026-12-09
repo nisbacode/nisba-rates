@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T07:54:51+00:00",
+ "checked_at": "2026-12-09T21:22:45+00:00",
  "fund_count": 50,
  "with_data": 50,
  "funds": [
@@ -40,7 +40,7 @@
     "ytd": -46.29,
     "1y": -47.65
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -278,7 +278,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000u679it9/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.78,
     "1w": 1.19,
@@ -295,7 +295,7 @@
     "ytd": 13.83,
     "1y": 12.21
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -557,7 +557,7 @@
     "ytd": 8.37,
     "1y": 7.58
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-08",
@@ -786,7 +786,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000u679it9/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.66,
     "1w": 1.03,
@@ -803,7 +803,7 @@
     "ytd": 13.92,
     "1y": 12.22
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -1062,7 +1062,7 @@
     "ytd": 8.52,
     "1y": 8.11
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-08",
@@ -1293,7 +1293,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000x9fti22/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.14,
     "1w": -1.67,
@@ -1310,7 +1310,7 @@
     "ytd": 14.65,
     "1y": 14.29
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -1570,7 +1570,7 @@
     "ytd": 2.46,
     "1y": 1.81
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-08",
@@ -1806,7 +1806,7 @@
    ],
    "factsheet": "https://www.ishares.com/gls-download/literature/fact-sheet/skuk-ishares-sukuk-ucits-etf-fund-fact-sheet-en-gb.pdf",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.03,
     "1w": -0.34,
@@ -1823,7 +1823,7 @@
     "ytd": 2.08,
     "1y": 1.57
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -2062,7 +2062,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000e8wzd37/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.15,
     "1w": 0.14,
@@ -2079,7 +2079,7 @@
     "ytd": 2.29,
     "1y": 1.08
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -2318,7 +2318,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie0009bc6k22/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.45,
     "1w": -3.55,
@@ -2335,7 +2335,7 @@
     "ytd": 36.74,
     "1y": 39.14
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -2593,7 +2593,7 @@
     "ytd": 7.8,
     "1y": 7.05
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-08",
@@ -2822,7 +2822,7 @@
    ],
    "factsheet": "https://etp.hanetf.com/Factsheet-AMAL-IE00BMYMHS24-en",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.05,
     "1w": -1.01,
@@ -2839,7 +2839,7 @@
     "ytd": 4.47,
     "1y": 2.05
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -3077,7 +3077,7 @@
    ],
    "factsheet": "https://etp.hanetf.com/Factsheet-AMAL-IE00BMYMHS24-en",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.02,
     "1w": -1.32,
@@ -3094,7 +3094,7 @@
     "ytd": 8.03,
     "1y": 4.45
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -3350,7 +3350,7 @@
     "ytd": 14.26,
     "1y": 13.95
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -3593,7 +3593,7 @@
    ],
    "factsheet": "https://www.ishares.com/gls-download/literature/fact-sheet/iswd-ishares-msci-world-islamic-ucits-etf-fund-fact-sheet-en-gb.pdf",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.0,
     "1w": -1.84,
@@ -3610,7 +3610,7 @@
     "ytd": 14.3,
     "1y": 13.95
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -3867,7 +3867,7 @@
     "ytd": 15.24,
     "1y": 14.25
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -4125,7 +4125,7 @@
     "ytd": 1.79,
     "1y": 0.86
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-05",
@@ -4378,7 +4378,7 @@
     "ytd": 2.0,
     "1y": 0.91
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -4636,7 +4636,7 @@
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-09-22",
@@ -4745,7 +4745,7 @@
     "ytd": null,
     "1y": 0.94
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -4867,7 +4867,7 @@
     "ytd": 29.26,
     "1y": 31.41
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -5124,7 +5124,7 @@
     "ytd": 37.32,
     "1y": 39.23
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -5365,7 +5365,7 @@
    ],
    "factsheet": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-dow-jones-islamic-global-developed-markets-ucits-etf-acc.html",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.11,
     "1w": -2.53,
@@ -5382,7 +5382,7 @@
     "ytd": 9.37,
     "1y": 8.97
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -5637,7 +5637,7 @@
     "ytd": 20.07,
     "1y": 18.83
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -5877,7 +5877,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000i5nv504/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.18,
     "1w": -2.43,
@@ -5894,7 +5894,7 @@
     "ytd": 19.88,
     "1y": 18.94
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -6156,7 +6156,7 @@
     "ytd": 11.58,
     "1y": 11.4
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -6414,7 +6414,7 @@
     "ytd": null,
     "1y": 8.74
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-08",
@@ -6518,7 +6518,7 @@
    ],
    "factsheet": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-physical-silver-etc.html",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.52,
     "1w": 4.56,
@@ -6535,7 +6535,7 @@
     "ytd": -34.86,
     "1y": -20.45
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -6791,7 +6791,7 @@
     "ytd": 13.62,
     "1y": 12.63
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -7045,7 +7045,7 @@
     "ytd": -9.51,
     "1y": -7.99
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -7283,7 +7283,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie0001xcfc82/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.24,
     "1w": -1.67,
@@ -7300,7 +7300,7 @@
     "ytd": 13.3,
     "1y": 12.59
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -7589,7 +7589,7 @@
     "ytd": -1.24,
     "1y": -1.02
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -7871,7 +7871,7 @@
     "ytd": null,
     "1y": 1.32
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -7993,7 +7993,7 @@
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-04-28",
@@ -8153,7 +8153,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000agfzm58/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.28,
     "1w": 0.59,
@@ -8170,7 +8170,7 @@
     "ytd": 8.95,
     "1y": 8.95
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -8431,7 +8431,7 @@
     "ytd": -9.47,
     "1y": -7.96
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -8675,7 +8675,7 @@
    ],
    "factsheet": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-physical-silver-etc.html",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.54,
     "1w": 4.5,
@@ -8692,7 +8692,7 @@
     "ytd": -34.84,
     "1y": -20.53
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -8929,7 +8929,7 @@
    ],
    "factsheet": "https://etp.hanetf.com/Factsheet-RMAU-XS2115336336-en",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.5,
     "1w": 4.9,
@@ -8946,7 +8946,7 @@
     "ytd": -9.38,
     "1y": -8.06
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -9185,7 +9185,7 @@
    ],
    "factsheet": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie000agfzm58/gb/en/factsheet",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.12,
     "1w": 0.42,
@@ -9202,7 +9202,7 @@
     "ytd": 9.6,
     "1y": 9.36
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -9444,7 +9444,7 @@
    ],
    "factsheet": "https://www.ishares.com/gls-download/literature/fact-sheet/isus-ishares-msci-usa-islamic-ucits-etf-fund-fact-sheet-en-gb.pdf",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.0,
     "1w": -2.99,
@@ -9461,7 +9461,7 @@
     "ytd": 17.17,
     "1y": 16.58
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -9716,7 +9716,7 @@
     "ytd": 17.18,
     "1y": 16.62
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -9955,7 +9955,7 @@
    ],
    "factsheet": "https://www.wisdomtree.com/gb/products/commodities/wisdomtree-physical-palladium",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -1.65,
     "1w": 5.01,
@@ -9972,7 +9972,7 @@
     "ytd": -38.98,
     "1y": -34.83
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -10226,7 +10226,7 @@
     "ytd": -30.63,
     "1y": -16.66
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -10463,7 +10463,7 @@
    ],
    "factsheet": "https://www.wisdomtree.com/gb/products/commodities/wisdomtree-physical-precious-metals",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": -0.41,
     "1w": 4.74,
@@ -10480,7 +10480,7 @@
     "ytd": -20.74,
     "1y": -14.39
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -10718,9 +10718,9 @@
    ],
    "factsheet": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-msci-acwi-islamic-m-series-ucits-etf-acc.html",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
-    "1d": 0.07,
+    "1d": -0.23,
     "1w": -2.76,
     "1m": -1.36,
     "6m": -6.53,
@@ -10728,14 +10728,14 @@
     "1y": null
    },
    "perf_gbp": {
-    "1d": -0.07,
+    "1d": -0.36,
     "1w": -2.74,
     "1m": 1.18,
     "6m": -3.92,
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-02-10",
@@ -10958,7 +10958,7 @@
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-01-23",
@@ -11188,7 +11188,7 @@
     "ytd": 12.58,
     "1y": 11.94
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -11458,7 +11458,7 @@
     "ytd": 1.79,
     "1y": 1.04
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2025-12-09",
@@ -11698,9 +11698,9 @@
    "proxy": "MWIM",
    "factsheet": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-msci-acwi-islamic-m-series-ucits-etf-acc.html",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
-    "1d": -0.07,
+    "1d": -0.36,
     "1w": -2.74,
     "1m": 1.18,
     "6m": -3.92,
@@ -11708,14 +11708,14 @@
     "1y": null
    },
    "perf_gbp": {
-    "1d": -0.07,
+    "1d": -0.36,
     "1w": -2.74,
     "1m": 1.18,
     "6m": -3.92,
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-02-10",
@@ -11917,7 +11917,7 @@
    ],
    "factsheet": "https://www.wahed.com/uk/spwi",
    "as_of": "2026-12-08",
-   "price_date": "2026-12-08",
+   "price_date": "2026-12-09",
    "perf": {
     "1d": 0.2,
     "1w": -3.27,
@@ -11934,7 +11934,7 @@
     "ytd": null,
     "1y": null
    },
-   "updated_at": "2026-12-09T07:54:51+00:00",
+   "updated_at": "2026-12-09T21:22:45+00:00",
    "hist_gbp": [
     [
      "2026-01-20",
