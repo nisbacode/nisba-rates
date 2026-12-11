@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-10T23:30:38+00:00",
+ "checked_at": "2026-12-11T23:55:39+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "oYc1ryDdhyY",
+   "title": "Defined benefit vs defined contribution pensions",
+   "published_at": "2026-12-11T19:02:11Z",
+   "url": "https://www.youtube.com/watch?v=oYc1ryDdhyY",
+   "duration": "PT1M16S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/oYc1ryDdhyY/hqdefault.jpg",
+   "description": "Do you know which pension you have? The difference explained, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "p9kyraqhP6k",
    "title": "The Lifetime ISA's 25% government bonus explained",
@@ -291,16 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/XSZ80c-MXXI/hqdefault.jpg",
    "description": ""
-  },
-  {
-   "id": "Ey-4G3NvQmg",
-   "title": "Is wealth evil? ... and how to make more of it",
-   "published_at": "2026-10-11T15:03:04Z",
-   "url": "https://www.youtube.com/watch?v=Ey-4G3NvQmg",
-   "duration": "PT7M53S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/Ey-4G3NvQmg/hqdefault.jpg",
-   "description": "Is wealth evil, or can a Muslim aim to build it? In this video we break down how Islam views wealth, and how to go about making more of it in the right way.\n\n\u26a0\ufe0f Disclaimer: This video is for educational purposes only and should not be considered financial advice. Always do your own research before m"
   }
  ]
 }
