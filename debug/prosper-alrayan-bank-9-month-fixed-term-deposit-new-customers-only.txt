@@ -1,4 +1,4 @@
 {
- "aer": 4.99,
- "line": "4.95% Gross / 4.99% AER*"
+ "aer": 5.02,
+ "line": "4.99% Gross / 5.02% AER*"
 }
