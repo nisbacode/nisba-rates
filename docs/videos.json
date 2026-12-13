@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-12T22:42:48+00:00",
+ "checked_at": "2026-12-13T22:14:46+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "RmvYw7N4A3I",
+   "title": "How risk changes in retirement",
+   "published_at": "2026-12-13T19:02:03Z",
+   "url": "https://www.youtube.com/watch?v=RmvYw7N4A3I",
+   "duration": "PT1M22S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/RmvYw7N4A3I/hqdefault.jpg",
+   "description": "The risks in retirement are different from the risks while you're saving. Here's what changes, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "28Pq1n0sOdQ",
    "title": "The main asset classes explained",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/OdNmB-Acxxc/hqdefault.jpg",
    "description": ""
-  },
-  {
-   "id": "hdyhEnzF5Hc",
-   "title": "Is wealth evil? ... and how to make more of it",
-   "published_at": "2026-10-15T09:46:17Z",
-   "url": "https://www.youtube.com/watch?v=hdyhEnzF5Hc",
-   "duration": "PT27S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/hdyhEnzF5Hc/hqdefault.jpg",
-   "description": "Let's look at real life examples of how wealth and wealth creation is regarded in Islam\n\nwww.nisba.co.uk for more tools, education and our flagship Academy"
   }
  ]
 }
