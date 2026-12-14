@@ -49,7 +49,7 @@ w:'Shariah screening and research for over 32,000 stocks and ETFs against eight 
 f:'Muslim Xchange Inc., a Canadian company based in Mississauga, Ontario',
 r:'We found no FCA authorisation. It is a research and screening tool and does not hold your money or investments.',
 p:'UK protections such as the FSCS and the Financial Ombudsman would not apply.'},
-{n:'Nester',logo:'https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2148749493/images/257e368-78d1-32b3-6d13-4c4b7e430cd_logo-nester.png',c:'Property investment',s:'auth',frn:'915346',url:'https://www.nester.com',
+{n:'Nester',logo:'https://cdn.jsdelivr.net/gh/nisbacode/nisba-rates@c3e1ecbf09806f76ff367757b8856e1e8f729f2a/site/logos/nester.png',c:'Property investment',s:'auth',frn:'915346',url:'https://www.nester.com',
 w:'Peer-to-peer platform for Shariah-compliant finance secured on UK property, including an Innovative Finance ISA.',
 f:'Nester Platform Ltd',
 r:'Authorised and regulated by the FCA.',
