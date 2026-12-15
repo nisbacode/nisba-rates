@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-13T22:14:46+00:00",
+ "checked_at": "2026-12-15T02:41:10+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "FlqhzMNH6kg",
+   "title": "Lifetime ISA: the key rules",
+   "published_at": "2026-12-14T19:02:14Z",
+   "url": "https://www.youtube.com/watch?v=FlqhzMNH6kg",
+   "duration": "PT1M6S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/FlqhzMNH6kg/hqdefault.jpg",
+   "description": "Thinking about a Lifetime ISA? Adel covers the key rules, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "RmvYw7N4A3I",
    "title": "How risk changes in retirement",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/43vrkLaDTXc/hqdefault.jpg",
    "description": "Should you use a Cash ISA or an Islamic savings account in the UK? In this video, we compare Cash ISAs with Shariah-compliant savings accounts to find out which option could leave you better off after tax.\n\nCash ISAs offer tax-free returns, but that doesn't automatically make them the best choice fo"
-  },
-  {
-   "id": "OdNmB-Acxxc",
-   "title": "What is going on with this HSBC sharia fund?",
-   "published_at": "2026-10-15T13:32:37Z",
-   "url": "https://www.youtube.com/watch?v=OdNmB-Acxxc",
-   "duration": "PT2M51S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/OdNmB-Acxxc/hqdefault.jpg",
-   "description": ""
   }
  ]
 }
