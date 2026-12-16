@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-15T02:41:10+00:00",
+ "checked_at": "2026-12-16T02:38:33+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "4a69D4L-RU4",
+   "title": "How much can you put in your pension each year?",
+   "published_at": "2026-12-15T19:01:32Z",
+   "url": "https://www.youtube.com/watch?v=4a69D4L-RU4",
+   "duration": "PT1M10S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/4a69D4L-RU4/hqdefault.jpg",
+   "description": "And where does tax relief come in? Explained, from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "FlqhzMNH6kg",
    "title": "Lifetime ISA: the key rules",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/jadn7CpOP-I/hqdefault.jpg",
    "description": "Some HSBC Islamic funds have been found to invest in companies linked to Israel and the IDF, including Palantir. But what actually changed, who decides which stocks go into these funds, and should you move your pension because of it?\n\nIn this video I break down why the HSBC Islamic Global Equity Ind"
-  },
-  {
-   "id": "43vrkLaDTXc",
-   "title": "Cash ISA: Tax-Free\u2026 But Is It Actually Better?",
-   "published_at": "2026-10-15T15:57:56Z",
-   "url": "https://www.youtube.com/watch?v=43vrkLaDTXc",
-   "duration": "PT9M51S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/43vrkLaDTXc/hqdefault.jpg",
-   "description": "Should you use a Cash ISA or an Islamic savings account in the UK? In this video, we compare Cash ISAs with Shariah-compliant savings accounts to find out which option could leave you better off after tax.\n\nCash ISAs offer tax-free returns, but that doesn't automatically make them the best choice fo"
   }
  ]
 }
