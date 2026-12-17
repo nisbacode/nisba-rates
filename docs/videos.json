@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-16T17:34:14+00:00",
+ "checked_at": "2026-12-17T13:45:12+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "T79WIK4D4G4",
+   "title": "What is an annuity?",
+   "published_at": "2026-12-16T19:01:51Z",
+   "url": "https://www.youtube.com/watch?v=T79WIK4D4G4",
+   "duration": "PT56S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/T79WIK4D4G4/hqdefault.jpg",
+   "description": "How an annuity turns a pension into income, explained from 6 Steps to Halal Investing.\n\nGet the book at nisba.co.uk\nEducation only, not personalised financial advice.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts #short"
+  },
   {
    "id": "4a69D4L-RU4",
    "title": "How much can you put in your pension each year?",
@@ -291,16 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/jnhFao2VuTg/hqdefault.jpg",
    "description": ""
-  },
-  {
-   "id": "jadn7CpOP-I",
-   "title": "HSBC Islamic Fund and Palantir: What Actually Happened",
-   "published_at": "2026-10-15T21:34:41Z",
-   "url": "https://www.youtube.com/watch?v=jadn7CpOP-I",
-   "duration": "PT23M39S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/jadn7CpOP-I/hqdefault.jpg",
-   "description": "Some HSBC Islamic funds have been found to invest in companies linked to Israel and the IDF, including Palantir. But what actually changed, who decides which stocks go into these funds, and should you move your pension because of it?\n\nIn this video I break down why the HSBC Islamic Global Equity Ind"
   }
  ]
 }
