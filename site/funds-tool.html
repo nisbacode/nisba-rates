@@ -33,10 +33,16 @@
         <h3 class="nf-h3">Compare performance</h3>
         <p class="nf-sub" id="nf-chart-sub">Tick up to 5 funds in the list to compare growth of £100 over the last year.</p>
       </div>
-      <button type="button" class="nf-clear" id="nf-clear" hidden>Clear</button>
+      <div class="nf-chart-btns">
+        <button type="button" class="nf-clear" id="nf-clear" hidden>Clear</button>
+        <button type="button" class="nf-toggle" id="nf-toggle" aria-expanded="false" aria-controls="nf-chart-body">Show chart</button>
+      </div>
     </div>
-    <div id="nf-chart" class="nf-chart"></div>
-    <div id="nf-legend" class="nf-legend"></div>
+    <div id="nf-chart-body" hidden>
+      <div id="nf-chart" class="nf-chart"></div>
+      <div id="nf-legend" class="nf-legend"></div>
+    </div>
+    <p class="nf-corr">Want to see which funds tend to move together? Try the <a class="nf-link" href="/correlations">fund correlations tool</a>.</p>
   </div>
 
   <div class="nf-summary" id="nf-summary"></div>
@@ -87,6 +93,12 @@
 .nf-h3{font-family:'Playfair Display',Georgia,serif;font-size:24px;margin:0 0 4px;color:var(--ink)}
 .nf-sub{margin:0;font-size:13.5px;color:var(--mut)}
 .nf-clear{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.nf-chart-btns{display:flex;gap:8px;align-items:center;flex:none}
+.nf-toggle{border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.nf-toggle:hover{border-color:var(--o)}
+.nf-toggle::after{content:" ▾";font-size:11px}
+.nf-toggle[aria-expanded="true"]::after{content:" ▴"}
+.nf-corr{margin:12px 0 0;font-size:13px;color:var(--mut)}
 .nf-chart{margin-top:12px;width:100%}
 .nf-chart svg{display:block;width:100%;height:auto}
 .nf-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:8px;font-size:13px}
@@ -320,7 +332,7 @@
       $('nf-chart-sub').textContent = 'Growth of £100 over the last year, in pounds.';
     }
     var narrow = ($('nf-chart').clientWidth || 900) < 600;
-    var W = narrow ? 420 : 900, H = narrow ? 300 : 300, P = {l:narrow ? 40 : 46, r:10, t:12, b:28};
+    var W = narrow ? 420 : 900, H = narrow ? 240 : 220, P = {l:narrow ? 40 : 46, r:10, t:12, b:28};
     var series = picks.map(function(f){
       var h = f.hist_gbp, base = h[0][1];
       return { f:f, pts: h.map(function(r){ return [new Date(r[0]).getTime(), r[1] / base * 100]; }) };
@@ -365,6 +377,16 @@
   $('nf-acc').addEventListener('change', function(){ S.acc = this.value; render(); });
   $('nf-fee').addEventListener('change', function(){ S.fee = Number(this.value); render(); });
   $('nf-clear').addEventListener('click', function(){ S.picks = []; render(); });
+  // The chart starts collapsed; it opens on the button or when a fund is ticked.
+  var chartOpen = false;
+  function setChart(open){
+    chartOpen = open;
+    $('nf-chart-body').hidden = !open;
+    $('nf-toggle').textContent = open ? 'Hide chart' : 'Show chart';
+    $('nf-toggle').setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && data) drawChart();
+  }
+  $('nf-toggle').addEventListener('click', function(){ setChart(!chartOpen); });
   var lastW = window.innerWidth;
   window.addEventListener('resize', function(){ if (Math.abs(window.innerWidth - lastW) > 80) { lastW = window.innerWidth; if (data) drawChart(); } });
   document.querySelector('#nf-table thead').addEventListener('click', function(e){
@@ -384,7 +406,7 @@
     var t = c.dataset.t, i = S.picks.indexOf(t);
     if (c.checked && i < 0) { if (S.picks.length >= 5) { c.checked = false; return; } S.picks.push(t); }
     if (!c.checked && i >= 0) S.picks.splice(i, 1);
-    drawChart();
+    if (S.picks.length && !chartOpen) setChart(true); else drawChart();
     $('nf-chart-card').scrollIntoView && window.innerWidth < 900 && S.picks.length === 1 && $('nf-chart-card').scrollIntoView({behavior:'smooth', block:'start'});
   });
   if (window.NisbaGate) window.NisbaGate.onUnlock(render);
