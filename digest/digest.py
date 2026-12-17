@@ -287,7 +287,11 @@ def email(d, base, notes, fm, first=False, n_accounts=None, n_funds=None):
     if fm["top"] or d["new_funds"] or d["removed_funds"]:
         H.append(h2("Halal funds"))
         if fm["top"]:
-            H.append(p(f"The biggest price moves since {esc(since)} across the {fm['count']} funds on our list, in pounds."))
+            # the window runs between weekly price points, so name its real dates (it can start a few days before
+            # the last email, and a big move in those days would otherwise read as "since" that email)
+            f0, f1 = fm["top"][0]["from"], fm["top"][0]["to"]
+            H.append(p(f"The biggest price moves from {esc(fmt_date(f0))} to {esc(fmt_date(f1))} across the "
+                       f"{fm['count']} funds on our list, in pounds."))
 
             def fund_rows(xs, title, colour, arrow):
                 out = (f'<tr><td colspan="2" style="{SANS}font-size:15px;color:{colour};font-weight:bold;'
