@@ -23,6 +23,7 @@ the snapshot in digest/pending.json, and runs "sent" the next week once Kajabi s
 broadcast as delivered. Until then the baseline stays put, so a skipped week is not lost.
 """
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -277,6 +278,12 @@ def email(d, base, notes, fm, first=False, n_accounts=None, n_funds=None):
                f"font-size:13px;color:{GREY};margin:8px 0 0 0;"))
     H.append(button(f"Compare all {n_accounts} accounts" if n_accounts else "Compare every account", SAVINGS_URL))
 
+    if notes:  # hand written news sits under the rates so it is seen; [text](url) becomes a link
+        H.append(h2("Coming up at Nisba"))
+        H += [p(re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: link(m.group(1), m.group(2)),
+                       re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", esc(line.lstrip("- ").strip()))))
+              for line in notes.splitlines() if line.strip()]
+
     if fm["top"] or d["new_funds"] or d["removed_funds"]:
         H.append(h2("Halal funds"))
         if fm["top"]:
@@ -303,9 +310,6 @@ def email(d, base, notes, fm, first=False, n_accounts=None, n_funds=None):
             H.append(p("<strong>Taken off the list:</strong> " + esc(", ".join(x["name"] for x in d["removed_funds"]))))
         H.append(p(link(f"See all {n_funds} funds side by side" if n_funds else "See all the funds side by side",
                         FUNDS_URL, bold=True)))
-    if notes:
-        H.append(h2("Also new at Nisba"))
-        H += [p(esc(line.lstrip("- ").strip())) for line in notes.splitlines() if line.strip()]
     H += [f'<hr style="border:none;border-top:1px solid {LINE};margin:28px 0 20px 0;">',
           p("A good rate is a tool, not a plan. What suits you depends on what the money is for and when you need it, "
             "which is what the Nisba six step framework walks you through."),

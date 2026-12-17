@@ -1,0 +1,3 @@
+- **Set up your first Islamic savings account**, Monday 11 January, 8pm, online, £1. With rates like these, now is a good time to get your savings working. We go through opening an account step by step, and you get a written guide afterwards. [Book your place for £1](https://www.nisba.co.uk/offers/QKQw2CLZ/checkout)
+- **Halal pensions**, Tuesday 5 January, 8pm, online, free. [Register on the events page](https://www.nisba.co.uk/events)
+- **Want a plan, not just a rate?** If you would like one to one financial advice on your pension, ISA or savings, Ahmad is taking calls right through the holidays, even on Christmas Day. [Book a call](https://www.nisba.co.uk/financial-planning)
