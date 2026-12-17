@@ -101,6 +101,7 @@ How to Improve Your Home Energy Efficiency
 Calculators
 How much will it cost me?
 How much finance can I have?
+Document translation service
 Products for New Customers
 Products for Existing Customers
 Apply for Home Finance
@@ -122,6 +123,7 @@ Calculators
 Buy-to-Let Affordability
 How much will it cost me?
 Rental Yield Calculator
+Document translation service
 Products for New Customers
 Products for Existing Customers
 Apply for Buy-to-Let
@@ -205,7 +207,7 @@ More Info
 Account Name
 6 Month Fixed Term Woodland Saver
 AER*
-3.75%
+5.00%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -216,7 +218,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Woodland Saver
 AER*
-5.05%
+5.39%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -227,7 +229,7 @@ More Info & Apply Online
 Account Name
 18 Month Fixed Term Woodland Saver
 AER*
-5.10%
+5.35%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -238,7 +240,7 @@ More Info & Apply Online
 Account Name
 2 Year Fixed Term Woodland Saver
 AER*
-5.15%
+5.44%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -249,7 +251,7 @@ More Info & Apply Online
 Account Name
 3 Year Fixed Term Woodland Saver
 AER*
-3.85%
+5.35%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -260,7 +262,7 @@ More Info & Apply Online
 Account Name
 4 Year Fixed Term Woodland Saver
 AER*
-3.90%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -271,7 +273,7 @@ More Info & Apply Online
 Account Name
 5 Year Fixed Term Woodland Saver
 AER*
-5.20%
+5.45%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -282,7 +284,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Community Saver
 AER*
-5.00%
+5.34%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -367,7 +369,7 @@ More Info & Apply Online
 Account Name
 1 Year Fixed Term Woodland Cash ISA
 AER*
-5.00%
+5.29%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -378,7 +380,7 @@ More Info & Apply Online
 Account Name
 18 Month Fixed Term Woodland Cash ISA
 AER*
-5.00%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -389,7 +391,7 @@ More Info & Apply Online
 Account Name
 2 Year Fixed Term Woodland Cash ISA
 AER*
-5.10%
+5.25%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -400,7 +402,7 @@ More Info & Apply Online
 Account Name
 3 Year Fixed Term Woodland Cash ISA
 AER*
-3.65%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -411,7 +413,7 @@ More Info & Apply Online
 Account Name
 4 Year Fixed Term Woodland Cash ISA
 AER*
-3.65%
+5.20%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -422,7 +424,7 @@ More Info & Apply Online
 Account Name
 5 Year Fixed Term Woodland Cash ISA
 AER*
-5.20%
+5.25%
 Minimum Initial Deposit
 £1000
 Withdrawals
@@ -449,9 +451,9 @@ Click here
 to access the guide for how the FSCS protects your money.
 Please note only compensation related queries should be directed to the FSCS.
 Latest News
+Gatehouse Bank introduces in-house document translation service
 Half of UK consumers willing to switch to Islamic finance
 Gatehouse Bank partners with Eco Approach to help customers improve home energy efficiency
-Gatehouse Bank launches Community Saver Account to combat youth homelessness
 Insights
 Cut Your Bills: Reducing Energy Use at Home
 Know Your BDM - Thomas Humphreys
