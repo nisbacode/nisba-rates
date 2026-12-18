@@ -1,7 +1,27 @@
 {
- "checked_at": "2026-12-17T13:45:12+00:00",
+ "checked_at": "2026-12-18T13:21:28+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "R-7HUEqaNJw",
+   "title": "Is Your Pension Funding Israel? The \u00a312.2bn Claim vs Reality",
+   "published_at": "2026-12-17T20:42:53Z",
+   "url": "https://www.youtube.com/watch?v=R-7HUEqaNJw",
+   "duration": "PT16M22S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/R-7HUEqaNJw/hqdefault.jpg",
+   "description": "What is the UK\u2019s \u00a3402 billion Local Government Pension Scheme (LGPS) actually invested in?\n\nWith 6.8 million members, the LGPS is one of the largest pension schemes in the UK. But what does it own, where is the money invested, and why have some councils struggled to divest from controversial compani"
+  },
+  {
+   "id": "QMb_IgFvlOM",
+   "title": "HSBC MSCI Europe Islamic ETF: halal investing in Europe",
+   "published_at": "2026-12-17T19:02:27Z",
+   "url": "https://www.youtube.com/watch?v=QMb_IgFvlOM",
+   "duration": "PT58S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/QMb_IgFvlOM/hqdefault.jpg",
+   "description": "Want some Europe in your halal portfolio? Here's a look at the HSBC MSCI Europe Islamic ETF.\n\nLearn more at nisba.co.uk\nEducation only, not personalised financial advice. Capital at risk.\n\n#halalinvesting #islamicfinance #muslimmoney #nisba #shorts"
+  },
   {
    "id": "T79WIK4D4G4",
    "title": "What is an annuity?",
@@ -281,26 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/eANMuokvmyc/hqdefault.jpg",
    "description": "Ever wonder how Shariah compliant funds pick their stocks? It is not a subjective choice but a mechanical, rule-based screening process. MSCI and FTSE set the quantitative criteria, removing human bias from the index selection. #ShariahInvesting #IslamicFinance #StockMarket #FinancialLiteracy #Inves"
-  },
-  {
-   "id": "Z5WtsdhNABY",
-   "title": "Let\u2019s learn about options",
-   "published_at": "2026-10-20T11:09:13Z",
-   "url": "https://www.youtube.com/watch?v=Z5WtsdhNABY",
-   "duration": "PT2M15S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/Z5WtsdhNABY/hqdefault.jpg",
-   "description": ""
-  },
-  {
-   "id": "jnhFao2VuTg",
-   "title": "5 financial things to do at 18 as a Muslim #foryour #xycba #islamicfinance #investing #muslim",
-   "published_at": "2026-10-18T19:49:47Z",
-   "url": "https://www.youtube.com/watch?v=jnhFao2VuTg",
-   "duration": "PT53S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/jnhFao2VuTg/hqdefault.jpg",
-   "description": ""
   }
  ]
 }
