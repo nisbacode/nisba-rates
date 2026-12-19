@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-18T13:21:28+00:00",
+ "checked_at": "2026-12-19T12:45:18+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "8cYR0dCo7ec",
+   "title": "Income vs wealth: are you ready for when the pay stops?",
+   "published_at": "2026-12-18T21:01:25Z",
+   "url": "https://www.youtube.com/watch?v=8cYR0dCo7ec",
+   "duration": "PT39S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/8cYR0dCo7ec/hqdefault.jpg",
+   "description": "Your income stops when you stop working. Will your wealth be ready?\n\nI was speaking to a teacher who works long hours. Picking the right account type could unlock thousands, but most of us are too busy to think about it. Meanwhile, cash in the bank loses value every year.\n\nIncome is trading your tim"
+  },
   {
    "id": "R-7HUEqaNJw",
    "title": "Is Your Pension Funding Israel? The \u00a312.2bn Claim vs Reality",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/WxUQmtHFDcw/hqdefault.jpg",
    "description": "Can you build a Sharia-compliant investment portfolio on AJ Bell \u2014 and are the fees worth it?\n\nIn this review, we explore AJ Bell for Muslim investors in the UK, including Islamic funds and ETFs, ISAs and SIPPs, sukuk, purification, Sharia-compliant savings options, dealing fees and a practical walk"
-  },
-  {
-   "id": "eANMuokvmyc",
-   "title": "How Are Sharia-Compliant Stocks Selected? #shorts",
-   "published_at": "2026-10-21T12:48:17Z",
-   "url": "https://www.youtube.com/watch?v=eANMuokvmyc",
-   "duration": "PT2M42S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/eANMuokvmyc/hqdefault.jpg",
-   "description": "Ever wonder how Shariah compliant funds pick their stocks? It is not a subjective choice but a mechanical, rule-based screening process. MSCI and FTSE set the quantitative criteria, removing human bias from the index selection. #ShariahInvesting #IslamicFinance #StockMarket #FinancialLiteracy #Inves"
   }
  ]
 }
