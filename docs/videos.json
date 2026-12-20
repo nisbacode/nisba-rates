@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-19T12:45:18+00:00",
+ "checked_at": "2026-12-20T12:51:42+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "765rni9qJc8",
+   "title": "The best Islamic easy access savings rate in the UK right now",
+   "published_at": "2026-12-19T21:01:30Z",
+   "url": "https://www.youtube.com/watch?v=765rni9qJc8",
+   "duration": "PT20S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/765rni9qJc8/hqdefault.jpg",
+   "description": "Every Muslim in the UK should have one of these: an easy access Islamic savings account.\n\nIt pays you an expected profit rate, and right now one of the best is QIB UK via Raisin at 4.09% AER. Profit is paid monthly and your money is protected by the FSCS.\n\nWant the full list of Islamic savings accou"
+  },
   {
    "id": "8cYR0dCo7ec",
    "title": "Income vs wealth: are you ready for when the pay stops?",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/PclX1oZnVGA/hqdefault.jpg",
    "description": "\u2060 @deniztalks_ it\u2019s quite frustrating to understand how to invest Islamically we understand your frustration"
-  },
-  {
-   "id": "WxUQmtHFDcw",
-   "title": "Can You Build a Halal Portfolio on AJ Bell? FULL GUIDE",
-   "published_at": "2026-10-22T20:18:16Z",
-   "url": "https://www.youtube.com/watch?v=WxUQmtHFDcw",
-   "duration": "PT13M58S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/WxUQmtHFDcw/hqdefault.jpg",
-   "description": "Can you build a Sharia-compliant investment portfolio on AJ Bell \u2014 and are the fees worth it?\n\nIn this review, we explore AJ Bell for Muslim investors in the UK, including Islamic funds and ETFs, ISAs and SIPPs, sukuk, purification, Sharia-compliant savings options, dealing fees and a practical walk"
   }
  ]
 }
