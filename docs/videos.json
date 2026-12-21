@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-20T12:51:42+00:00",
+ "checked_at": "2026-12-21T16:12:48+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "DZ7-eHXJBvo",
+   "title": "From \u00a321k teacher to learning to invest: where to start",
+   "published_at": "2026-12-20T20:02:37Z",
+   "url": "https://www.youtube.com/watch?v=DZ7-eHXJBvo",
+   "duration": "PT33S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/DZ7-eHXJBvo/hqdefault.jpg",
+   "description": "I used to be a teacher earning \u00a321,000 and working 80 hours a week.\n\nMaybe you're in the same position: lots of hours, not that much money. At some point you'll have to step away, so learn how to make your money grow in the background while you carry on with life.\n\nNisba Academy takes you from A to "
+  },
   {
    "id": "765rni9qJc8",
    "title": "The best Islamic easy access savings rate in the UK right now",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/4e02wB1zKAo/hqdefault.jpg",
    "description": "COCOA Invest advertises 6.75% expected annual profit on a 12-month GBP term. But is it worth considering for UK Muslims looking for halal ways to grow their savings?\n\nIn this COCOA Invest review, we look at how the platform works, what its expected profit rate means, its fees and FCA authorization, "
-  },
-  {
-   "id": "PclX1oZnVGA",
-   "title": "#foryou #halalentertainment #islamicfinance #podcast",
-   "published_at": "2026-10-26T19:42:05Z",
-   "url": "https://www.youtube.com/watch?v=PclX1oZnVGA",
-   "duration": "PT1M26S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/PclX1oZnVGA/hqdefault.jpg",
-   "description": "\u2060 @deniztalks_ it\u2019s quite frustrating to understand how to invest Islamically we understand your frustration"
   }
  ]
 }
