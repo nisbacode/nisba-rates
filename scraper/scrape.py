@@ -31,7 +31,8 @@ DEBUG = ROOT / "debug"
 
 MIN_RATE, MAX_RATE = 0.1, 10.0      # anything outside this is treated as a misread
 MANUAL_MAX_AGE = 14                 # days before a hand-checked rate is flagged
-MAX_JUMP = 1.5                      # percentage points in one day before we ask a human
+MAX_JUMP = 1.5                      # a move bigger than this in one day is checked against similar accounts
+OUT_OF_LINE = 0.75                  # points outside the range of similar accounts before we ask a human
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -41,6 +42,24 @@ session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept-Language": "en-GB,en;q=0.9"})
 
 _cache: dict[str, str] = {}
+
+
+def in_line(acc: dict, rate: float, accounts: list[dict], current: dict[str, float]) -> bool:
+    """True if rate sits within the range of similar accounts (same type and ISA flag), plus a margin.
+
+    Similar means the same bank first; if that bank has fewer than two, the same type across all banks.
+    Ahmad's rule (22 Dec 2026): accept big moves unless they are completely out of line with other rates.
+    """
+    def peers(same_bank: bool) -> list[float]:
+        return [current[a["id"]] for a in accounts
+                if a["id"] != acc["id"] and a["id"] in current and a["type"] == acc["type"]
+                and bool(a.get("isa")) == bool(acc.get("isa")) and (not same_bank or a["bank"] == acc["bank"])]
+    p = peers(True)
+    if len(p) < 2:
+        p = peers(False)
+    if not p:
+        return False
+    return min(p) - OUT_OF_LINE <= rate <= max(p) + OUT_OF_LINE
 
 
 def fetch(url: str) -> str:
@@ -311,6 +330,7 @@ def main() -> int:
     notes: list[str] = []
     raisin_pages: dict[str, dict] = {}
     out_accounts = []
+    current = {a["id"]: prev.get(a["id"], {}).get("rate", a["rate"]) for a in cfg["accounts"]}
 
     for acc in cfg["accounts"]:
         old = prev.get(acc["id"], {})
@@ -348,8 +368,8 @@ def main() -> int:
                 error = "not found on the page (may have been withdrawn or renamed)"
             elif not (MIN_RATE <= rate <= MAX_RATE):
                 error = f"read {rate}% which looks wrong"
-            elif abs(rate - last_good) > MAX_JUMP:
-                error = f"read {rate}%, a jump of more than {MAX_JUMP} points from {last_good}%; kept the old figure until checked"
+            elif abs(rate - last_good) > MAX_JUMP and not in_line(acc, rate, cfg["accounts"], current):
+                error = f"read {rate}%, a jump of more than {MAX_JUMP} points from {last_good}% and out of line with similar accounts; kept the old figure until checked"
         except Exception as e:  # noqa: BLE001
             error = f"error: {e}"
             rate = None
@@ -364,6 +384,7 @@ def main() -> int:
                 rec["previous_rate"] = last_good
                 rec["rate_changed"] = today
             rec["rate"] = rate
+            current[acc["id"]] = rate
             rec["last_verified"] = now.isoformat()
         out_accounts.append(rec)
 

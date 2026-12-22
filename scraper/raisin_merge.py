@@ -5,7 +5,8 @@ Input (a text file, or stdin): one line per bank page, as raisin_fetch.js return
 
 Rules (the same ones the daily check has always used):
 - rate within MAX_JUMP points of the current one: update rate and source.checked to today
-- rate moved by more than MAX_JUMP: keep the old rate, report HELD
+- rate moved by more than MAX_JUMP: accept it if it is in line with similar accounts
+  (same bank and type, see in_line), otherwise keep the old rate and report HELD
 - product no longer listed on a page that was read: remove the account, report WITHDRAWN
 - new product on one of these (Islamic) banks: add it, report ADDED
 A bank whose line is missing or starts with ERR is left untouched and reported.
@@ -26,8 +27,22 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "accounts.json"
 MAX_JUMP = 1.5
+OUT_OF_LINE = 0.75  # points outside the range of similar accounts before a big move is held
 SLUG_TO_BANK = {"qib": "qib", "al-rayan-bank": "al-rayan", "kuwait-finance-house-plc": "kfh"}
 RAISIN_AFFILIATE = "https://raisin-uk.pxf.io/c/8107925/941068/12683"
+
+
+def in_line(acc: dict, rate: float, accounts: list[dict]) -> bool:
+    """True if rate sits within the range of similar accounts (same type and ISA flag), plus a margin.
+    Same bank first; if it has fewer than two, the same type across all banks."""
+    def peers(same_bank: bool) -> list[float]:
+        return [a["rate"] for a in accounts
+                if a["id"] != acc["id"] and a["type"] == acc["type"] and bool(a.get("isa")) == bool(acc.get("isa"))
+                and (not same_bank or a["bank"] == acc["bank"])]
+    p = peers(True)
+    if len(p) < 2:
+        p = peers(False)
+    return bool(p) and min(p) - OUT_OF_LINE <= rate <= max(p) + OUT_OF_LINE
 
 
 def to_num(s: str):
@@ -133,8 +148,8 @@ def main() -> int:
         if o is None:
             out.append(f"WITHDRAWN: {acc['id']} {acc['name']} ({slug}) no longer listed on Raisin; removed")
             continue
-        if abs(o["rate"] - acc["rate"]) > MAX_JUMP:
-            out.append(f"HELD: {acc['id']} {acc['name']} ({slug}) Raisin shows {o['rate']}%, more than {MAX_JUMP} points from {acc['rate']}%; kept the old rate")
+        if abs(o["rate"] - acc["rate"]) > MAX_JUMP and not in_line(acc, o["rate"], accounts):
+            out.append(f"HELD: {acc['id']} {acc['name']} ({slug}) Raisin shows {o['rate']}%, more than {MAX_JUMP} points from {acc['rate']}% and out of line with similar accounts; kept the old rate")
             needs_look = True
         else:
             if o["rate"] != acc["rate"]:
