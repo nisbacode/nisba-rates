@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-21T16:12:48+00:00",
+ "checked_at": "2026-12-22T14:36:41+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "RQniPWY4mXk",
+   "title": "Down on a halal world fund? Why it's not a big deal",
+   "published_at": "2026-12-21T21:02:02Z",
+   "url": "https://www.youtube.com/watch?v=RQniPWY4mXk",
+   "duration": "PT1M5S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/RQniPWY4mXk/hqdefault.jpg",
+   "description": "Down 2.63% on a halal world fund, and not worried.\n\nInvesting in businesses through funds is long term. Short-term dips are normal, and selling out when you're scared is how people miss the return.\n\nSince 1970 the pound has lost around 95% of its buying power. Investing is how you protect the value "
+  },
   {
    "id": "DZ7-eHXJBvo",
    "title": "From \u00a321k teacher to learning to invest: where to start",
@@ -291,16 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/6m-b5V0NJ78/hqdefault.jpg",
    "description": "Once again, these blanket statements highlight the lack of financial knowledge within the Muslim community when it comes to investing. We seriously need more EDUCATION on this topic.            #foryou #xycba #budget #techstock #islamicfinance"
-  },
-  {
-   "id": "4e02wB1zKAo",
-   "title": "6.75% Halal Profit? What You Need to Know About COCOA Invest",
-   "published_at": "2026-10-29T21:25:19Z",
-   "url": "https://www.youtube.com/watch?v=4e02wB1zKAo",
-   "duration": "PT12M10S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/4e02wB1zKAo/hqdefault.jpg",
-   "description": "COCOA Invest advertises 6.75% expected annual profit on a 12-month GBP term. But is it worth considering for UK Muslims looking for halal ways to grow their savings?\n\nIn this COCOA Invest review, we look at how the platform works, what its expected profit rate means, its fees and FCA authorization, "
   }
  ]
 }
