@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-22T14:36:41+00:00",
+ "checked_at": "2026-12-23T14:19:40+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "x6jPgGX5hOU",
+   "title": "ISA or pension? The account mistake that costs thousands",
+   "published_at": "2026-12-22T21:01:39Z",
+   "url": "https://www.youtube.com/watch?v=x6jPgGX5hOU",
+   "duration": "PT52S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/x6jPgGX5hOU/hqdefault.jpg",
+   "description": "Investing the right way, in a halal way, matters.\n\nMany people get the basics wrong, like picking the wrong account type. Over time those mistakes can add up to tens of thousands of pounds, or more.\n\nStart with your goal, then understand each account: when you can access it, the tax treatment and an"
+  },
   {
    "id": "RQniPWY4mXk",
    "title": "Down on a halal world fund? Why it's not a big deal",
@@ -291,16 +301,6 @@
    "is_short": false,
    "thumbnail": "https://i.ytimg.com/vi/sjG_Rz1dsKY/hqdefault.jpg",
    "description": "Which platform offers the cheapest Islamic funds in the UK? We compare 9 investing platforms to find the lowest-cost Islamic equity funds, Sukuk funds and currency-hedged Sukuk funds.\n\nThis video compares fund fees only, not platform fees. The cheapest fund does not necessarily mean the cheapest pla"
-  },
-  {
-   "id": "6m-b5V0NJ78",
-   "title": "These blanket statements highlight the lack of financial knowledge #foryou #podcast #xycba",
-   "published_at": "2026-11-01T17:29:49Z",
-   "url": "https://www.youtube.com/watch?v=6m-b5V0NJ78",
-   "duration": "PT42S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/6m-b5V0NJ78/hqdefault.jpg",
-   "description": "Once again, these blanket statements highlight the lack of financial knowledge within the Muslim community when it comes to investing. We seriously need more EDUCATION on this topic.            #foryou #xycba #budget #techstock #islamicfinance"
   }
  ]
 }
