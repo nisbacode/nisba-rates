@@ -1,0 +1,1 @@
+**The next Nisba Academy starts on Thursday 7 January at 8pm.** Five weeks of live online classes with Ahmad and Adel, recorded if you miss one, and you finish with your own halal investing plan. [See how it works and save your place](https://www.nisba.co.uk/academy)

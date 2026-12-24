@@ -104,7 +104,7 @@ BUCKETS = [  # (label, test) for the best-rate table; ISAs are kept separate
     ("Cash ISA, fixed", lambda a: a["isa"] and a["type"] == "fixed"),
 ]
 SUSPICIOUS_MOVE = 1.5  # percentage points; a best rate moving more than this is probably a data problem
-MIN_DAYS = 13          # the email goes out every two weeks: build says due only once the baseline is this old
+MIN_DAYS = 12          # every two weeks: the check runs on Wednesdays, and 12 still counts when the last one went out on a Thursday
 NOTES = HERE / "notes.md"  # optional "other news" lines Ahmad adds by hand; cleared by "sent"
 
 
