@@ -1,7 +1,17 @@
 {
- "checked_at": "2026-12-24T14:20:53+00:00",
+ "checked_at": "2026-12-25T14:17:01+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "D-joPYjrZhc",
+   "title": "The cash ISA cut is scrapped. Here's the real lesson #shorts",
+   "published_at": "2026-12-24T18:04:13Z",
+   "url": "https://www.youtube.com/watch?v=D-joPYjrZhc",
+   "duration": "PT1M5S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/D-joPYjrZhc/hqdefault.jpg",
+   "description": "The cash ISA cut has been scrapped. You can still put in the full \u00a320,000 a year.\n\nThe bigger lesson: the rules around ISAs, pensions and savings change all the time. From April 2027, tax on savings profit outside an ISA goes up, and unused pensions can count for inheritance tax.\n\nSo keep an eye on "
+  },
   {
    "id": "YDoyNoQ4Fk4",
    "title": "\u00a31,000 in 8 things. One year later #shorts",
@@ -291,16 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/rPvKUfPunpw/hqdefault.jpg",
    "description": "The S&P Global 1200 Shariah Select Index, which the HSBC Islamic Global Equity Index Fund tracks, will exclude weapons and military contracting companies from 23 November 2026. Learn more at https://www.nisba.co.uk. This is education, not financial advice. #halalinvesting #islamicfinance #shorts #sh"
-  },
-  {
-   "id": "zSRQ_eeNOBU",
-   "title": "Aviva Islamic Funds: Lower-Cost Investing Inside a Pension #shorts",
-   "published_at": "2026-11-07T17:18:25Z",
-   "url": "https://www.youtube.com/watch?v=zSRQ_eeNOBU",
-   "duration": "PT51S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/zSRQ_eeNOBU/hqdefault.jpg",
-   "description": "Aviva pension accounts offer global Islamic equity funds at around 0.15% and currency-hedged sukuk at 0.25%. The caveat: these lower-cost funds are only available inside a pension. #IslamicFinance #HalalInvesting #PensionFunds #FundFees"
   }
  ]
 }
