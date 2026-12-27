@@ -1,7 +1,27 @@
 {
- "checked_at": "2026-12-26T13:42:41+00:00",
+ "checked_at": "2026-12-27T13:57:48+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "gzA2PFOBqTg",
+   "title": "Did your Islamic savings rate go up? #shorts",
+   "published_at": "2026-12-27T10:01:46Z",
+   "url": "https://www.youtube.com/watch?v=gzA2PFOBqTg",
+   "duration": "PT21S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/gzA2PFOBqTg/hqdefault.jpg",
+   "description": "Islamic savings rates have been moving.\n\nWe looked at one year fixed accounts from six Islamic banks. Between 24 October and 23 December 2026, five went up and one went down.\n\nThese are expected profit rates and are not guaranteed. Rates can change, so check the live rate first. QIB and KFH are thro"
+  },
+  {
+   "id": "D5z7sT_2680",
+   "title": "Why you should spread your money #shorts",
+   "published_at": "2026-12-26T18:03:17Z",
+   "url": "https://www.youtube.com/watch?v=D5z7sT_2680",
+   "duration": "PT1M35S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/D5z7sT_2680/hqdefault.jpg",
+   "description": "What if one of your investments went to zero?\n\nIf your money is spread across hundreds of companies, it might not be a big deal. One company failing would only be a tiny slice of your money.\n\nThat is the idea behind diversification. A global fund gives you a share in companies from around the world,"
+  },
   {
    "id": "yijXRNytsZ4",
    "title": "What fell the most in 2026? #shorts",
@@ -281,26 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/7nWcjSgNbzU/hqdefault.jpg",
    "description": ""
-  },
-  {
-   "id": "kfs6LxDt5rU",
-   "title": "Best easy access Islamic savings rate in the UK right now",
-   "published_at": "2026-11-12T18:04:45Z",
-   "url": "https://www.youtube.com/watch?v=kfs6LxDt5rU",
-   "duration": "PT45S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/kfs6LxDt5rU/hqdefault.jpg",
-   "description": "The best rate I could find on an easy access Islamic savings account right now. No riba: you earn an expected profit rate instead of interest, and you can withdraw whenever you need to.\n\nThe rate is variable, so check the latest before you open an account.\n\nCompare halal savings accounts: https://ww"
-  },
-  {
-   "id": "c0CP42gBWn8",
-   "title": "What You Lose When You Opt Out of Nest Pension",
-   "published_at": "2026-11-12T17:44:55Z",
-   "url": "https://www.youtube.com/watch?v=c0CP42gBWn8",
-   "duration": "PT9M3S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/c0CP42gBWn8/hqdefault.jpg",
-   "description": "Thinking about opting out of your Nest Pension because you're concerned about Sharia compliance?\n\nBefore you decide, discover what's inside the Nest Sharia Fund, how its 70/30 investment split works, the Palantir controversy, and what you could lose in employer contributions and tax relief.\n\nWe also"
   }
  ]
 }
