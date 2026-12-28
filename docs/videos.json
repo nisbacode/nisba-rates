@@ -1,7 +1,37 @@
 {
- "checked_at": "2026-12-27T13:57:48+00:00",
+ "checked_at": "2026-12-28T17:19:44+00:00",
  "channel": "https://www.youtube.com/@nisbainvest",
  "videos": [
+  {
+   "id": "fU0pBGmJ5zI",
+   "title": "Every Muslim Should Have One of These (Islamic Savings Accounts)",
+   "published_at": "2026-12-28T16:41:53Z",
+   "url": "https://www.youtube.com/watch?v=fU0pBGmJ5zI",
+   "duration": "PT49S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/fU0pBGmJ5zI/hqdefault.jpg",
+   "description": "The best easy access rate we can find on a UK Islamic savings account today is 4.14% (expected profit rate, checked 28 December 2026). How they work, FSCS protection up to \u00a3120,000, and why you often open one through a third party platform.\n\nCompare UK Islamic savings accounts: https://www.nisba.co."
+  },
+  {
+   "id": "6QzsF-NFezw",
+   "title": "1p to \u00a31 million. How long?",
+   "published_at": "2026-12-28T13:02:38Z",
+   "url": "https://www.youtube.com/watch?v=6QzsF-NFezw",
+   "duration": "PT1M15S",
+   "is_short": false,
+   "thumbnail": "https://i.ytimg.com/vi/6QzsF-NFezw/hqdefault.jpg",
+   "description": "How long would it take one penny to become \u00a31 million?\n\nAt 8% a year, about 240 years. And half of that million arrives in the last nine.\n\nThat's compounding. The slow years at the start look like nothing, but they build everything that comes after.\n\nDid the answer surprise you?\n\nThis is an example "
+  },
+  {
+   "id": "FNVdBNrYsxU",
+   "title": "You pay taxes when... #shorts",
+   "published_at": "2026-12-27T18:02:54Z",
+   "url": "https://www.youtube.com/watch?v=FNVdBNrYsxU",
+   "duration": "PT35S",
+   "is_short": true,
+   "thumbnail": "https://i.ytimg.com/vi/FNVdBNrYsxU/hqdefault.jpg",
+   "description": "You pay taxes when you earn, when you buy, when you drive and even when you die.\n\nBut there are accounts that can cut the tax on your investments: the ISA, Lifetime ISA, Junior ISA and SIPP.\n\nWhich one do you use?\n\nTaking money out of a Lifetime ISA early, other than for a first home or after 60, us"
+  },
   {
    "id": "gzA2PFOBqTg",
    "title": "Did your Islamic savings rate go up? #shorts",
@@ -271,36 +301,6 @@
    "is_short": true,
    "thumbnail": "https://i.ytimg.com/vi/uC8Qbq7bvIM/hqdefault.jpg",
    "description": "#foryou #xycba #halalinvesting #muslimfinance #ukmuslims"
-  },
-  {
-   "id": "GVv-EA5P0n4",
-   "title": "As a Sharia-compliant financial adviser, this is how we work \ud83d\udc47",
-   "published_at": "2026-11-28T15:53:32Z",
-   "url": "https://www.youtube.com/watch?v=GVv-EA5P0n4",
-   "duration": "PT1M13S",
-   "is_short": false,
-   "thumbnail": "https://i.ytimg.com/vi/GVv-EA5P0n4/hqdefault.jpg",
-   "description": "#foryou #xycba #halalinvesting #islamicfinance #muslimsinuk"
-  },
-  {
-   "id": "Wno8bATw1pI",
-   "title": "Comment \u201cGuide\u201d to receive a free intro into Halal Investing #foryou #xycba #investing #muslim",
-   "published_at": "2026-11-25T20:43:45Z",
-   "url": "https://www.youtube.com/watch?v=Wno8bATw1pI",
-   "duration": "PT48S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/Wno8bATw1pI/hqdefault.jpg",
-   "description": ""
-  },
-  {
-   "id": "7nWcjSgNbzU",
-   "title": "Thank you to everyone that came and we hope you guys benefited\ud83d\ude4f#investing #islamicfinance #london",
-   "published_at": "2026-11-24T12:47:41Z",
-   "url": "https://www.youtube.com/watch?v=7nWcjSgNbzU",
-   "duration": "PT44S",
-   "is_short": true,
-   "thumbnail": "https://i.ytimg.com/vi/7nWcjSgNbzU/hqdefault.jpg",
-   "description": ""
   }
  ]
 }
