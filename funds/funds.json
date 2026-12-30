@@ -410,7 +410,8 @@
    "accumulation_income": "Accumulation",
    "purification": "N/A",
    "platforms": [
-    "AjBell"
+    "AjBell",
+    "Trading212"
    ],
    "ft": {
     "symbol": "HSKG:LSE:GBP",
